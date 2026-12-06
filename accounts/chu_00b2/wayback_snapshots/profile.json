@@ -1,20 +1,12 @@
 {
   "name": "Iris CHU_00B2🍥",
   "username": "@chu_00b2",
-  "bio": "只是一个疑似双相的蕾蕾而已捏:3\n老公 @Orange_Chr1s",
+  "bio": "只是一个疑似双相的蕾蕾而已捏:3",
   "location": "Shanghai",
   "link": "https://t.me/CHU_00B2",
   "avatar": "avatar/avatar.jpg",
   "banner": "avatar/1500x500.jpg",
   "pinned": "",
-  "_avatar_source": "https://pbs.twimg.com/profile_images/2077689103819345920/1ZMEmXLK_normal.jpg",
-  "bio_entities": {
-    "mentions": [
-      {
-        "end": 33,
-        "start": 20,
-        "username": "Orange_Chr1s"
-      }
-    ]
-  }
+  "_avatar_source": "https://pbs.twimg.com/profile_images/2117153574304247808/zZaeqIJl_normal.jpg",
+  "bio_entities": {}
 }
