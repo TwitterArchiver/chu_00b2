@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2109147147530903648",
+    "created_at": "2026-10-11T05:00:40.000Z",
+    "display_text_range": [
+      0,
+      121
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T06:00:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109147147530903648"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 121,
+          "id": "1720665183188922368",
+          "start": 116,
+          "username": "grok"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/_korekuni_ryuj…",
+          "end": 145,
+          "expanded_url": "https://twitter.com/_korekuni_ryuji/status/2109128345925431692",
+          "start": 122,
+          "url": "https://t.co/E45ssS2gO6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109147147530903648",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109128345925431692",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "请分析这个账号近期的帖子和回复以及 profile, 并尝试描述以下内容\n性别:\n实际年龄:\n心理年龄:\n兴趣爱好:\n性格:\n优点:\n缺点:\n智商 (可估算, 请给出各群指数) :\n描述我的合适形容词:\n疯癫度 (1~100) :\n@grok https://t.co/E45ssS2gO6"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2109147147530903648",
+        "created_at": "2026-10-11T05:00:40.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T06:00:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109147147530903648"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 121,
+              "id": "1720665183188922368",
+              "start": 116,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/_korekuni_ryuj…",
+              "end": 145,
+              "expanded_url": "https://twitter.com/_korekuni_ryuji/status/2109128345925431692",
+              "start": 122,
+              "url": "https://t.co/E45ssS2gO6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109147147530903648",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109128345925431692",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "请分析这个账号近期的帖子和回复以及 profile, 并尝试描述以下内容\n性别:\n实际年龄:\n心理年龄:\n兴趣爱好:\n性格:\n优点:\n缺点:\n智商 (可估算, 请给出各群指数) :\n描述我的合适形容词:\n疯癫度 (1~100) :\n@grok https://t.co/E45ssS2gO6"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1811393690008756225",
+        "conversation_id": "2109128345925431692",
+        "created_at": "2026-10-11T03:45:58.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T04:45:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109128345925431692"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 121,
+              "id": "1720665183188922368",
+              "start": 116,
+              "username": "grok"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109128345925431692",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 89,
+          "like_count": 2,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "请分析这个账号近期的帖子和回复以及 profile, 并尝试描述以下内容\n性别:\n实际年龄:\n心理年龄:\n兴趣爱好:\n性格:\n优点:\n缺点:\n智商 (可估算, 请给出各群指数) :\n描述我的合适形容词:\n疯癫度 (1~100) :\n@grok"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3\n老公 @Orange_Chr1s",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 20,
+                "username": "Orange_Chr1s"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2109147147530903648",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2107726727762022615",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077689103819345920/1ZMEmXLK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 987,
+          "following_count": 1597,
+          "like_count": 16829,
+          "listed_count": 1,
+          "media_count": 64,
+          "tweet_count": 588
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-11T13:34:50.000Z",
+        "description": "我是物语\n前世:@Mikatsuki_iryu\n地雷系/重力系/病娇全肯定bot\n想骚扰我🚪68纯绿，不一定回信息",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 8,
+                "username": "Mikatsuki_iryu"
+              }
+            ]
+          }
+        },
+        "id": "1811393690008756225",
+        "is_identity_verified": false,
+        "location": "Kasukabe-shi, Saitama",
+        "most_recent_tweet_id": "2109146367717458215",
+        "name": "♪物语咏叹调♪🐈‍⬛",
+        "pinned_tweet_id": "2105995622876881388",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1811393690008756225/1763210288",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106793773917462528/mEjJpC7s_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 319,
+          "following_count": 193,
+          "like_count": 1890,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 1491
+        },
+        "url": "",
+        "username": "_korekuni_ryuji",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109147163297030266",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9154336,
+          "following_count": 4,
+          "like_count": 145,
+          "listed_count": 7781,
+          "media_count": 3999451,
+          "tweet_count": 140210800
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

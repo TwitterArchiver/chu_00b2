@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2112703257445585249",
+    "created_at": "2026-10-21T15:39:20.000Z",
+    "display_text_range": [
+      9,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T16:39:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112931750716518477"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1735557014087237632",
+          "start": 0,
+          "username": "eth2060"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112931750716518477",
+    "in_reply_to_user_id": "1735557014087237632",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112703257445585249",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@eth2060 yes"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2112703257445585249",
+        "created_at": "2026-10-21T15:39:20.000Z",
+        "display_text_range": [
+          9,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T16:39:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112931750716518477"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1735557014087237632",
+              "start": 0,
+              "username": "eth2060"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112931750716518477",
+        "in_reply_to_user_id": "1735557014087237632",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112703257445585249",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@eth2060 yes"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1735557014087237632",
+        "conversation_id": "2112703257445585249",
+        "created_at": "2026-10-21T00:31:23.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T01:31:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112703257445585249"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112703257445585249",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 33074,
+          "like_count": 220,
+          "quote_count": 1,
+          "reply_count": 556,
+          "retweet_count": 28
+        },
+        "reply_settings": "everyone",
+        "text": "如果80000美元对你来说是一大笔钱，请关注我，回复“yes”并查看你的私信。\n\n你有24小时"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2112931750716518477",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2111667222565544157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111712941276049408/rn733IxD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1099,
+          "following_count": 1745,
+          "like_count": 17900,
+          "listed_count": 0,
+          "media_count": 75,
+          "tweet_count": 758
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-15T07:07:17.000Z",
+        "description": "进VIP群➕我个人电报号∶ ETH206\n\n电报万人群∶ https://t.co/9jDGzGtf7p",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+7WcX24Abr7IzZ…",
+                "end": 52,
+                "expanded_url": "https://t.me/+7WcX24Abr7IzZmU9",
+                "start": 29,
+                "url": "https://t.co/9jDGzGtf7p"
+              }
+            ]
+          }
+        },
+        "id": "1735557014087237632",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2112928994618392882",
+        "name": "天津币侠",
+        "pinned_tweet_id": "2103564282663444829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1735557014087237632/1790368682",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103560012404850688/Mn7RWYDi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27561,
+          "following_count": 1014,
+          "like_count": 26,
+          "listed_count": 10,
+          "media_count": 1014,
+          "tweet_count": 3273
+        },
+        "url": "",
+        "username": "eth2060",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

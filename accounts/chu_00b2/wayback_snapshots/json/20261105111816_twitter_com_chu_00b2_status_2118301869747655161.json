@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2118301869747655161",
+    "created_at": "2026-11-05T11:18:16.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T12:18:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118301869747655161"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1874838241855352832",
+          "start": 3,
+          "username": "biliboardcn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118301869747655161",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 37
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117960840917963247",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @biliboardcn: 300fo抽奖~\n我也不是很有钱啦，所以不是很豪华\n一等：18.8r × 1\n二等：8.88r × 2\n三等：5.2 × 3\n\n因为粉丝成分比较杂，所以不太好直接送什么东西，就抽点红包吧\n\n11月13日开奖（刚好是我下一轮哔哩哔哩激励提现的日子…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2118301869747655161",
+        "created_at": "2026-11-05T11:18:16.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T12:18:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118301869747655161"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1874838241855352832",
+              "start": 3,
+              "username": "biliboardcn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118301869747655161",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 37
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117960840917963247",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @biliboardcn: 300fo抽奖~\n我也不是很有钱啦，所以不是很豪华\n一等：18.8r × 1\n二等：8.88r × 2\n三等：5.2 × 3\n\n因为粉丝成分比较杂，所以不太好直接送什么东西，就抽点红包吧\n\n11月13日开奖（刚好是我下一轮哔哩哔哩激励提现的日子…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874838241855352832",
+        "conversation_id": "2117960840917963247",
+        "created_at": "2026-11-04T12:43:08.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T13:43:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117960840917963247"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117960840917963247",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 6531,
+          "like_count": 137,
+          "quote_count": 0,
+          "reply_count": 111,
+          "retweet_count": 37
+        },
+        "reply_settings": "everyone",
+        "text": "300fo抽奖~\n我也不是很有钱啦，所以不是很豪华\n一等：18.8r × 1\n二等：8.88r × 2\n三等：5.2 × 3\n\n因为粉丝成分比较杂，所以不太好直接送什么东西，就抽点红包吧\n\n11月13日开奖（刚好是我下一轮哔哩哔哩激励提现的日子😋）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2118301881206468797",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2111667222565544157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117153574304247808/zZaeqIJl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1110,
+          "following_count": 1815,
+          "like_count": 18958,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 938
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-02T15:21:07.000Z",
+        "description": "hrt/oder\n码农/账号运营/B站7w粉丝小up/术力口重度依赖/瓦罗兰特\n09在校高三生，欢迎互fo",
+        "id": "1874838241855352832",
+        "is_identity_verified": false,
+        "location": "中国",
+        "most_recent_tweet_id": "2118249492332081397",
+        "name": "零落",
+        "pinned_tweet_id": "2117521354060878150",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117186348893519872/594g_I7__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 487,
+          "following_count": 518,
+          "like_count": 268,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 273
+        },
+        "url": "",
+        "username": "biliboardcn",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,392 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10045225402",
+          "name": "X"
+        }
+      }
+    ],
+    "conversation_id": "2117279416451748167",
+    "created_at": "2026-11-02T15:35:24.000Z",
+    "display_text_range": [
+      0,
+      145
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T16:35:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117279416451748167"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1720665183188922368",
+          "start": 3,
+          "username": "grok"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/Lanan_2984/sta…",
+          "end": 169,
+          "expanded_url": "https://twitter.com/Lanan_2984/status/2116919570674098597",
+          "start": 146,
+          "url": "https://t.co/oOWDrTQNj3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117279416451748167",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116919570674098597",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "跟風\n@grok \n\n根據我的推文和個人檔案，誠實地分析我：   性別：   性取向：   心理年齡：   隱藏性格：   IQ 估計：   最能代表我的一個詞：   喜歡的事物 TOP5：   討厭的事物 TOP5：   在 Twitter 上最適合我的戀愛風格：   和我最相配的名人： https://t.co/oOWDrTQNj3"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2117279416451748167",
+        "created_at": "2026-11-02T15:35:24.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T16:35:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117279416451748167"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1720665183188922368",
+              "start": 3,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/Lanan_2984/sta…",
+              "end": 169,
+              "expanded_url": "https://twitter.com/Lanan_2984/status/2116919570674098597",
+              "start": 146,
+              "url": "https://t.co/oOWDrTQNj3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117279416451748167",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116919570674098597",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "跟風\n@grok \n\n根據我的推文和個人檔案，誠實地分析我：   性別：   性取向：   心理年齡：   隱藏性格：   IQ 估計：   最能代表我的一個詞：   喜歡的事物 TOP5：   討厭的事物 TOP5：   在 Twitter 上最適合我的戀愛風格：   和我最相配的名人： https://t.co/oOWDrTQNj3"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2063632258897252352",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2116919570674098597",
+        "created_at": "2026-11-01T15:45:30.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T16:45:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116919570674098597"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1720665183188922368",
+              "start": 3,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/olinsuwini/sta…",
+              "end": 168,
+              "expanded_url": "https://twitter.com/olinsuwini/status/2116698451937505741",
+              "start": 145,
+              "url": "https://t.co/K3mc2rzthA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116919570674098597",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 521,
+          "like_count": 8,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116698451937505741",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "跟風\n@grok\n\n根據我的推文和個人檔案，誠實地分析我：   性別：   性取向：   心理年齡：   隱藏性格：   IQ 估計：   最能代表我的一個詞：   喜歡的事物 TOP5：   討厭的事物 TOP5：   在 Twitter 上最適合我的戀愛風格：   和我最相配的名人： https://t.co/K3mc2rzthA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2117279416451748167",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2111667222565544157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117153574304247808/zZaeqIJl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1097,
+          "following_count": 1782,
+          "like_count": 18693,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 904
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-07T14:44:01.000Z",
+        "description": "双相/💊/🔪/INFP/泛性恋/非二元/友同友全部/我很温良可以找我吐黑泥/喜欢所有善良的人\ntg群：https://t.co/RvcpRR6ajO\n匿名箱↓",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+iKhquNgUYaQ0O…",
+                "end": 74,
+                "expanded_url": "https://t.me/+iKhquNgUYaQ0OTY1",
+                "start": 51,
+                "url": "https://t.co/RvcpRR6ajO"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lanan64541",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lanan64541",
+                "start": 0,
+                "url": "https://t.co/2wJQT6RK5G"
+              }
+            ]
+          }
+        },
+        "id": "2063632258897252352",
+        "is_identity_verified": false,
+        "location": "墓地",
+        "most_recent_tweet_id": "2117279160125243408",
+        "name": "蓝桉",
+        "pinned_tweet_id": "2116925844899889613",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2063632258897252352/1792501983",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106766469271007232/prV2ZKK7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 848,
+          "following_count": 453,
+          "like_count": 3227,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 1218
+        },
+        "url": "https://t.co/2wJQT6RK5G",
+        "username": "Lanan_2984",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117279432830271704",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9302648,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 8062,
+          "media_count": 4054436,
+          "tweet_count": 145893513
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

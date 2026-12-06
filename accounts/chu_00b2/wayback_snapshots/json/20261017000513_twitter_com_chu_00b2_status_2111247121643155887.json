@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2111238234089152723",
+    "created_at": "2026-10-17T00:05:13.000Z",
+    "display_text_range": [
+      19,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T01:05:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111247121643155887"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2070544483977232389",
+          "start": 0,
+          "username": "AkanoQWQ"
+        },
+        {
+          "end": 18,
+          "id": "2041384614887936000",
+          "start": 10,
+          "username": "Srakoul"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111247121643155887",
+    "in_reply_to_user_id": "2070544483977232389",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111238234089152723",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AkanoQWQ @Srakoul 我也是呢，万恶的碳酸锂吃的“正常”了一点的说，真的超级讨厌碳酸锂，抑制任何情感"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2111238226887512064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUyf-0XbEAAOS9K.jpg",
+        "width": 2851
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2111238234089152723",
+        "created_at": "2026-10-17T00:05:13.000Z",
+        "display_text_range": [
+          19,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T01:05:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111247121643155887"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2070544483977232389",
+              "start": 0,
+              "username": "AkanoQWQ"
+            },
+            {
+              "end": 18,
+              "id": "2041384614887936000",
+              "start": 10,
+              "username": "Srakoul"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111247121643155887",
+        "in_reply_to_user_id": "2070544483977232389",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111238234089152723",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AkanoQWQ @Srakoul 我也是呢，万恶的碳酸锂吃的“正常”了一点的说，真的超级讨厌碳酸锂，抑制任何情感"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111238226887512064"
+          ]
+        },
+        "author_id": "2070544483977232389",
+        "conversation_id": "2111238234089152723",
+        "created_at": "2026-10-16T23:29:54.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T00:29:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111238234089152723"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9Uk7K7khkn",
+              "end": 166,
+              "expanded_url": "https://x.com/AkanoQWQ/status/2111238234089152723/photo/1",
+              "media_key": "3_2111238226887512064",
+              "start": 143,
+              "url": "https://t.co/9Uk7K7khkn"
+            },
+            {
+              "display_url": "x.com/mario_2333/sta…",
+              "end": 190,
+              "expanded_url": "https://twitter.com/mario_2333/status/2111110802795049090",
+              "start": 167,
+              "url": "https://t.co/mkG3rXgD3C"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111238234089152723",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111238226887512064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 33,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111110802795049090",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "完全在意料之内的呢\n而且，以前咱可是比现在要恐怖（？）得多。不过经历了一些不好的事情以后变得“正常”一些了…\n其实我讨厌这样“正常”的自己。我还是喜欢自己以前那种沉重的，珍贵到离开就会死掉的爱🥰这样无价的爱才是最好的口阿\n可惜不仅失去了这样的爱，也多少感觉现在的自己不太有爱人的能力🥺 https://t.co/9Uk7K7khkn https://t.co/mkG3rXgD3C"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2111247121643155887",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2110059270805057982",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077689103819345920/1ZMEmXLK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1077,
+          "following_count": 1701,
+          "like_count": 17460,
+          "listed_count": 1,
+          "media_count": 69,
+          "tweet_count": 667
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-26T16:28:13.000Z",
+        "description": "退役OIer | 现役RMer | Counter-Strike | 超级萌豚（百合控!） | sim racing | 可爱是最高赞美！| 希望成为友善与温暖的人 | 🇨🇳简繁中文/🇬🇧ENG(installing…)",
+        "id": "2070544483977232389",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2111238234089152723",
+        "name": "Akano",
+        "pinned_tweet_id": "2077057751046558030",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070544483977232389/1784525401",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070544928502153218/ZFgKKGdd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 436,
+          "following_count": 419,
+          "like_count": 2880,
+          "listed_count": 2,
+          "media_count": 200,
+          "tweet_count": 1078
+        },
+        "url": "",
+        "username": "AkanoQWQ",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T05:16:45.000Z",
+        "description": "I like your meow~I want to be infused with meow ~\n2026/5/20   | tg：https://t.co/f1LQqmJfd1",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/Srakoul",
+                "end": 90,
+                "expanded_url": "http://t.me/Srakoul",
+                "start": 67,
+                "url": "https://t.co/f1LQqmJfd1"
+              }
+            ]
+          }
+        },
+        "id": "2041384614887936000",
+        "is_identity_verified": false,
+        "location": "石家庄",
+        "most_recent_tweet_id": "2109855546975383843",
+        "name": "Srakoulᅠ⁧~喵⁧",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041384614887936000/1775539302",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041386701415927808/FRJYuvup_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 168,
+          "following_count": 37,
+          "like_count": 68,
+          "listed_count": 1,
+          "media_count": 40,
+          "tweet_count": 140
+        },
+        "url": "",
+        "username": "Srakoul",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

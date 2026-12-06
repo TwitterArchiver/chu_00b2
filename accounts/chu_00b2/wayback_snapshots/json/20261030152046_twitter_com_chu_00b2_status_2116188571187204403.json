@@ -1,0 +1,190 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116188560261050368"
+      ]
+    },
+    "author_id": "1932043060550242304",
+    "conversation_id": "2116188571187204403",
+    "created_at": "2026-10-30T15:20:46.000Z",
+    "display_text_range": [
+      0,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T16:20:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116188571187204403"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/gutqQnQquY",
+          "end": 50,
+          "expanded_url": "https://x.com/chu_00b2/status/2116188571187204403/photo/1",
+          "media_key": "3_2116188560261050368",
+          "start": 27,
+          "url": "https://t.co/gutqQnQquY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116188571187204403",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116188560261050368"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "好像想明白了什么呢...希望是真的想明白了吧.... https://t.co/gutqQnQquY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2043,
+        "media_key": "3_2116188560261050368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV42SJQa8AARsn7.jpg",
+        "width": 1112
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116188560261050368"
+          ]
+        },
+        "author_id": "1932043060550242304",
+        "conversation_id": "2116188571187204403",
+        "created_at": "2026-10-30T15:20:46.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T16:20:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116188571187204403"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gutqQnQquY",
+              "end": 50,
+              "expanded_url": "https://x.com/chu_00b2/status/2116188571187204403/photo/1",
+              "media_key": "3_2116188560261050368",
+              "start": 27,
+              "url": "https://t.co/gutqQnQquY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116188571187204403",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116188560261050368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好像想明白了什么呢...希望是真的想明白了吧.... https://t.co/gutqQnQquY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2116188571187204403",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2111667222565544157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116064308463640576/mVrkn_4r_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1095,
+          "following_count": 1764,
+          "like_count": 18284,
+          "listed_count": 0,
+          "media_count": 83,
+          "tweet_count": 854
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

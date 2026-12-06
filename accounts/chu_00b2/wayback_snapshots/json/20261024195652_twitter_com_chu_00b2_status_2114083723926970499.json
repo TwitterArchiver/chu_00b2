@@ -1,0 +1,312 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114083717564239872"
+      ]
+    },
+    "author_id": "1932043060550242304",
+    "conversation_id": "2113898167133712465",
+    "created_at": "2026-10-24T19:56:52.000Z",
+    "display_text_range": [
+      10,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T20:56:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114083723926970499"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1568072395331874816",
+          "start": 0,
+          "username": "anheneko"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/s58UOjzFvr",
+          "end": 38,
+          "expanded_url": "https://x.com/chu_00b2/status/2114083723926970499/photo/1",
+          "media_key": "3_2114083717564239872",
+          "start": 15,
+          "url": "https://t.co/s58UOjzFvr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114083723926970499",
+    "in_reply_to_user_id": "1568072395331874816",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114083717564239872"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113898167133712465",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@anheneko 要素复杂 https://t.co/s58UOjzFvr"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1031,
+        "media_key": "3_2114083717564239872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVa78LLakAAvn1N.jpg",
+        "width": 1526
+      },
+      {
+        "height": 1031,
+        "media_key": "3_2113897412255469568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVYSfx0a0AAC2l1.jpg",
+        "width": 1526
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114083717564239872"
+          ]
+        },
+        "author_id": "1932043060550242304",
+        "conversation_id": "2113898167133712465",
+        "created_at": "2026-10-24T19:56:52.000Z",
+        "display_text_range": [
+          10,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T20:56:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114083723926970499"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1568072395331874816",
+              "start": 0,
+              "username": "anheneko"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/s58UOjzFvr",
+              "end": 38,
+              "expanded_url": "https://x.com/chu_00b2/status/2114083723926970499/photo/1",
+              "media_key": "3_2114083717564239872",
+              "start": 15,
+              "url": "https://t.co/s58UOjzFvr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114083723926970499",
+        "in_reply_to_user_id": "1568072395331874816",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114083717564239872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113898167133712465",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@anheneko 要素复杂 https://t.co/s58UOjzFvr"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113897412255469568"
+          ]
+        },
+        "author_id": "1568072395331874816",
+        "conversation_id": "2113898167133712465",
+        "created_at": "2026-10-24T07:39:32.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T08:39:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113898167133712465"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pG1atcGHn8",
+              "end": 81,
+              "expanded_url": "https://x.com/anheneko/status/2113898167133712465/photo/1",
+              "media_key": "3_2113897412255469568",
+              "start": 58,
+              "url": "https://t.co/pG1atcGHn8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113898167133712465",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113897412255469568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1139,
+          "impression_count": 321645,
+          "like_count": 1576,
+          "quote_count": 126,
+          "reply_count": 360,
+          "retweet_count": 124
+        },
+        "reply_settings": "everyone",
+        "text": "把这张图发给GPT，然后附上这句话：\n\n“用你所知道的关于我的所有东西填满这个房间，夸张一点”\n\n很好玩，去试试😋 https://t.co/pG1atcGHn8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2114083723926970499",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2111667222565544157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111712941276049408/rn733IxD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1108,
+          "following_count": 1762,
+          "like_count": 18043,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 813
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-09T03:02:59.000Z",
+        "description": "me：a new vibe coder\nAIGC菜鸟选手、AI跨境电商从业者\nAI、二次元爱好者喵，英语学习ing",
+        "id": "1568072395331874816",
+        "is_identity_verified": false,
+        "location": "超级无敌宇宙大饭店",
+        "most_recent_tweet_id": "2114046920746541388",
+        "name": "Kurumiko胡桃",
+        "pinned_tweet_id": "2113898167133712465",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1568072395331874816/1790782875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101134563015827456/S-N2Yff6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 476,
+          "following_count": 305,
+          "like_count": 691,
+          "listed_count": 0,
+          "media_count": 55,
+          "tweet_count": 750
+        },
+        "url": "",
+        "username": "anheneko",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

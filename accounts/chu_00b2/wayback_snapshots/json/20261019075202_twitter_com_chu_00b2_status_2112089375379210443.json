@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2112089375379210443",
+    "created_at": "2026-10-19T07:52:02.000Z",
+    "display_text_range": [
+      0,
+      142
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T08:52:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112089375379210443"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Shadowin__/sta…",
+          "end": 166,
+          "expanded_url": "https://twitter.com/Shadowin__/status/2111758436954497089",
+          "start": 143,
+          "url": "https://t.co/McaUWgbVKw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112089375379210443",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111758436954497089",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "其实我一出生就是女生，只是我得了一种基因病，会让我青春期分泌太多的雄激素，我小时候没发现这个，到长大了才发现。这个基因病应该是遗传我爸爸的，孩子应该是1/2的概率得这个病，但是这个病在男生身上表现就是正常的，在女生身上就是分泌太多雄激素而且分泌太少雌激素。哦对了，这个基因病叫Y染色体 https://t.co/McaUWgbVKw"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2112089375379210443",
+        "created_at": "2026-10-19T07:52:02.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T08:52:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112089375379210443"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Shadowin__/sta…",
+              "end": 166,
+              "expanded_url": "https://twitter.com/Shadowin__/status/2111758436954497089",
+              "start": 143,
+              "url": "https://t.co/McaUWgbVKw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112089375379210443",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111758436954497089",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "其实我一出生就是女生，只是我得了一种基因病，会让我青春期分泌太多的雄激素，我小时候没发现这个，到长大了才发现。这个基因病应该是遗传我爸爸的，孩子应该是1/2的概率得这个病，但是这个病在男生身上表现就是正常的，在女生身上就是分泌太多雄激素而且分泌太少雌激素。哦对了，这个基因病叫Y染色体 https://t.co/McaUWgbVKw"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1882465252664913920",
+        "conversation_id": "2111758436954497089",
+        "created_at": "2026-10-18T09:57:00.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T10:57:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111758436954497089"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111758436954497089",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 451,
+          "like_count": 8,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "其实我一出生就是女生，只是我得了一种基因病，会让我青春期分泌太多的雄激素，我小时候没发现这个，到长大了才发现。这个基因病应该是遗传我爸爸的，孩子应该是1/2的概率得这个病，但是这个病在男生身上表现就是正常的，在女生身上就是分泌太多雄激素而且分泌太少雌激素。哦对了，这个基因病叫Y染色体"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2112089375379210443",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2111667222565544157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111712941276049408/rn733IxD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1087,
+          "following_count": 1723,
+          "like_count": 17643,
+          "listed_count": 0,
+          "media_count": 74,
+          "tweet_count": 714
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-23T16:27:55.000Z",
+        "description": "She/Her║im a Chineeeze (from PRC)\nim a cute girl (MtF and 14 years old)\nHRT from 26/05/19 (years/months/days)\nI like prsk\nmy boyfriend: @3cq1055929",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "3cq1055929"
+              }
+            ]
+          }
+        },
+        "id": "1882465252664913920",
+        "is_identity_verified": false,
+        "location": "Uhan",
+        "most_recent_tweet_id": "2111880081308315965",
+        "name": "MPT",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1882465252664913920/1789493500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078072286004056064/3Wb-kaOy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 108,
+          "following_count": 156,
+          "like_count": 657,
+          "listed_count": 0,
+          "media_count": 46,
+          "tweet_count": 898
+        },
+        "url": "",
+        "username": "Shadowin__",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

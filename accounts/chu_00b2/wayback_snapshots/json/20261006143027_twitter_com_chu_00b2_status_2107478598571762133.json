@@ -1,0 +1,199 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107478561707945984"
+      ]
+    },
+    "author_id": "1932043060550242304",
+    "conversation_id": "2107478598571762133",
+    "created_at": "2026-10-06T14:30:27.000Z",
+    "display_text_range": [
+      0,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T15:30:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107478598571762133"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/sYh6GDcNmw",
+          "end": 42,
+          "expanded_url": "https://x.com/chu_00b2/status/2107478598571762133/photo/1",
+          "media_key": "3_2107478561707945984",
+          "start": 19,
+          "url": "https://t.co/sYh6GDcNmw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107478598571762133",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107478561707945984"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "全菌割手.jpg，完全无条件前后处理 https://t.co/sYh6GDcNmw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2107478561707945984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT9ElgJacAAP8_e.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107478561707945984"
+          ]
+        },
+        "author_id": "1932043060550242304",
+        "conversation_id": "2107478598571762133",
+        "created_at": "2026-10-06T14:30:27.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T15:30:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107478598571762133"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sYh6GDcNmw",
+              "end": 42,
+              "expanded_url": "https://x.com/chu_00b2/status/2107478598571762133/photo/1",
+              "media_key": "3_2107478561707945984",
+              "start": 19,
+              "url": "https://t.co/sYh6GDcNmw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107478598571762133",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107478561707945984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "全菌割手.jpg，完全无条件前后处理 https://t.co/sYh6GDcNmw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3\n老公 @Orange_Chr1s",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 20,
+                "username": "Orange_Chr1s"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2107478598571762133",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2106429074323431553",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077689103819345920/1ZMEmXLK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 983,
+          "following_count": 1558,
+          "like_count": 16161,
+          "listed_count": 1,
+          "media_count": 60,
+          "tweet_count": 540
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

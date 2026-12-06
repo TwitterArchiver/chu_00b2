@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2112792233166647699",
+    "created_at": "2026-10-21T06:24:56.000Z",
+    "display_text_range": [
+      0,
+      97
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T07:24:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112792233166647699"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Raiiin_J7/stat…",
+          "end": 121,
+          "expanded_url": "https://twitter.com/Raiiin_J7/status/2112644778710241307",
+          "start": 98,
+          "url": "https://t.co/TKRNjc73HR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112792233166647699",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112644778710241307",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "“OD”在音游领域最常见的含义是 Overall Difficulty（整体难度/判定严度），但它在不同游戏中也可能指代其他概念。在《osu!》里通常指“判定严度”，在《音击》里则指“溢出伤害” https://t.co/TKRNjc73HR"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2112792233166647699",
+        "created_at": "2026-10-21T06:24:56.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T07:24:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112792233166647699"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Raiiin_J7/stat…",
+              "end": 121,
+              "expanded_url": "https://twitter.com/Raiiin_J7/status/2112644778710241307",
+              "start": 98,
+              "url": "https://t.co/TKRNjc73HR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112792233166647699",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112644778710241307",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "“OD”在音游领域最常见的含义是 Overall Difficulty（整体难度/判定严度），但它在不同游戏中也可能指代其他概念。在《osu!》里通常指“判定严度”，在《音击》里则指“溢出伤害” https://t.co/TKRNjc73HR"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2091692877491716096",
+        "conversation_id": "2112644778710241307",
+        "created_at": "2026-10-20T20:39:00.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T21:39:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112644778710241307"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/qi06190610/sta…",
+              "end": 121,
+              "expanded_url": "https://twitter.com/qi06190610/status/2112415509450727692",
+              "start": 98,
+              "url": "https://t.co/eXBbfRxcuI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112644778710241307",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 295,
+          "like_count": 5,
+          "quote_count": 3,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112415509450727692",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "“OD”在音游领域最常见的含义是 Overall Difficulty（整体难度/判定严度），但它在不同游戏中也可能指代其他概念。在《osu!》里通常指“判定严度”，在《音击》里则指“溢出伤害” https://t.co/eXBbfRxcuI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2112792233166647699",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2111667222565544157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111712941276049408/rn733IxD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1095,
+          "following_count": 1741,
+          "like_count": 17796,
+          "listed_count": 0,
+          "media_count": 75,
+          "tweet_count": 735
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-24T01:21:28.000Z",
+        "description": "前世@Rian_qi7（RIP）\n已确诊:难治性OCD|重度MDD|轻度焦虑|重度睡眠障碍\n💊🚬 ，自学心理学与哲学中…\n21年底开始吃精神科药物至今\n6g Pr+33度白酒+4.4mg阿普幸存玩家\n 前卫/迷幻/独立摇滚|术力口|后朋克|社恐向|哲学|AGC|泛性向|友跨|\n会查成分互fo哦\n（可以叫我霁/雨齐",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 2,
+                "username": "Rian_qi7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raiiin_j7",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raiiin_j7",
+                "start": 0,
+                "url": "https://t.co/HpPNx91L2x"
+              }
+            ]
+          }
+        },
+        "id": "2091692877491716096",
+        "is_identity_verified": false,
+        "location": "人間（烂透了）",
+        "most_recent_tweet_id": "2112785993531355410",
+        "name": "霽🌈⃤",
+        "pinned_tweet_id": "2106679550893785410",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2091692877491716096/1791054622",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106679980910678016/WYuX-wSZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 381,
+          "following_count": 206,
+          "like_count": 2023,
+          "listed_count": 0,
+          "media_count": 39,
+          "tweet_count": 1350
+        },
+        "url": "https://t.co/HpPNx91L2x",
+        "username": "Raiiin_J7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2112935762438259055",
+    "created_at": "2026-10-21T19:09:22.000Z",
+    "display_text_range": [
+      9,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T20:09:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112984607050363344"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1875471329375440896",
+          "start": 0,
+          "username": "tbh2318"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112984607050363344",
+    "in_reply_to_user_id": "1875471329375440896",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112935762438259055",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tbh2318 蹲蹲喵"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4000,
+        "media_key": "3_2112935671279349760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVKnzFfbcAA_m4L.jpg",
+        "width": 3000
+      },
+      {
+        "height": 3888,
+        "media_key": "3_2112935729156481026",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVKn2dGaYAIVz-s.jpg",
+        "width": 3356
+      },
+      {
+        "height": 1027,
+        "media_key": "3_2112935741856808960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVKn3MaaAAA1D4B.jpg",
+        "width": 1465
+      },
+      {
+        "height": 854,
+        "media_key": "3_2112935752594309120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVKn30abQAART_-.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2112935762438259055",
+        "created_at": "2026-10-21T19:09:22.000Z",
+        "display_text_range": [
+          9,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T20:09:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112984607050363344"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1875471329375440896",
+              "start": 0,
+              "username": "tbh2318"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112984607050363344",
+        "in_reply_to_user_id": "1875471329375440896",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112935762438259055",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tbh2318 蹲蹲喵"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112935671279349760",
+            "3_2112935729156481026",
+            "3_2112935741856808960",
+            "3_2112935752594309120"
+          ]
+        },
+        "author_id": "1875471329375440896",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112935762438259055",
+        "created_at": "2026-10-21T15:55:16.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T16:55:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112935762438259055"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3oebsWHJCy",
+              "end": 167,
+              "expanded_url": "https://x.com/tbh2318/status/2112935762438259055/photo/1",
+              "media_key": "3_2112935671279349760",
+              "start": 144,
+              "url": "https://t.co/3oebsWHJCy"
+            },
+            {
+              "display_url": "pic.x.com/3oebsWHJCy",
+              "end": 167,
+              "expanded_url": "https://x.com/tbh2318/status/2112935762438259055/photo/1",
+              "media_key": "3_2112935729156481026",
+              "start": 144,
+              "url": "https://t.co/3oebsWHJCy"
+            },
+            {
+              "display_url": "pic.x.com/3oebsWHJCy",
+              "end": 167,
+              "expanded_url": "https://x.com/tbh2318/status/2112935762438259055/photo/1",
+              "media_key": "3_2112935741856808960",
+              "start": 144,
+              "url": "https://t.co/3oebsWHJCy"
+            },
+            {
+              "display_url": "pic.x.com/3oebsWHJCy",
+              "end": 167,
+              "expanded_url": "https://x.com/tbh2318/status/2112935762438259055/photo/1",
+              "media_key": "3_2112935752594309120",
+              "start": 144,
+              "url": "https://t.co/3oebsWHJCy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112935762438259055",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112935671279349760"
+          },
+          {
+            "media_key": "3_2112935729156481026"
+          },
+          {
+            "media_key": "3_2112935741856808960"
+          },
+          {
+            "media_key": "3_2112935752594309120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "转发评论点赞参与抽奖，满200转发抽三个，一等奖泰补两盒，二等奖泰补一盒，三等奖泰补一板，这泰补吃了不烧心，钱可以少挣，500送鲨鲨规矩不能坏，都有什么东西？东西好人心才实，放进去的每一样都得对得起宝宝们，现货有（泰补，艾斯妥凝胶，诺坤复），有就是有，别的没有就不能说有，嗯，要稳，路才能走得稳"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 221,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "转发评论点赞参与抽奖，满200转发抽三个，一等奖泰补两盒，二等奖泰补一盒，三等奖泰补一板，这泰补吃了不烧心，钱可以少挣，500送鲨鲨规矩不能坏，都有什么东西？东西好人心才实，放进去的每一样都得对得起宝宝们，现货有（泰补，艾斯妥凝胶，诺坤复），有就是有，别的没有就不能说有，嗯，要稳，路才 https://t.co/3oebsWHJCy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2112984607050363344",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2111667222565544157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111712941276049408/rn733IxD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1105,
+          "following_count": 1749,
+          "like_count": 17911,
+          "listed_count": 0,
+          "media_count": 76,
+          "tweet_count": 768
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-04T09:17:37.000Z",
+        "description": "97年大龄mtf，长居🇹🇭,tg是https://t.co/3lDzgyd6pf",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/tbh2318",
+                "end": 40,
+                "expanded_url": "http://t.me/tbh2318",
+                "start": 17,
+                "url": "https://t.co/3lDzgyd6pf"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/tbh2318",
+                "end": 23,
+                "expanded_url": "http://t.me/tbh2318",
+                "start": 0,
+                "url": "https://t.co/3lDzgyd6pf"
+              }
+            ]
+          }
+        },
+        "id": "1875471329375440896",
+        "is_identity_verified": false,
+        "location": "Bangkok",
+        "most_recent_tweet_id": "2112935762438259055",
+        "name": "乇乇 momo 糖商 🏳️‍⚧️🍥 泰补 诺坤复 艾斯妥凝胶",
+        "pinned_tweet_id": "2015750739793224183",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1875471329375440896/1759341416",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1973446999782596613/lAS5HqCx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1072,
+          "following_count": 1184,
+          "like_count": 120,
+          "listed_count": 4,
+          "media_count": 19,
+          "tweet_count": 60
+        },
+        "url": "https://t.co/3lDzgyd6pf",
+        "username": "tbh2318",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

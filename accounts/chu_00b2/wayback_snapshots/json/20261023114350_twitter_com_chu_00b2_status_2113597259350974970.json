@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2113597259350974970",
+    "created_at": "2026-10-23T11:43:50.000Z",
+    "display_text_range": [
+      0,
+      107
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T12:43:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113597259350974970"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1737792542828380160",
+          "start": 3,
+          "username": "diodes67"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113597259350974970",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 14
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113579952344125574",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @diodes67: 200fo抽奖帖 抽日版普瑞巴林\n一等奖 150mg 一盒\n二等奖 75mg一盒\n三等奖 25mg一盒\n\n关注转发评论参加\n10.28由gork开奖\n（话说谁能教我gork开奖的指令。。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2113597259350974970",
+        "created_at": "2026-10-23T11:43:50.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T12:43:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113597259350974970"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1737792542828380160",
+              "start": 3,
+              "username": "diodes67"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113597259350974970",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113579952344125574",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @diodes67: 200fo抽奖帖 抽日版普瑞巴林\n一等奖 150mg 一盒\n二等奖 75mg一盒\n三等奖 25mg一盒\n\n关注转发评论参加\n10.28由gork开奖\n（话说谁能教我gork开奖的指令。。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1737792542828380160",
+        "conversation_id": "2113579952344125574",
+        "created_at": "2026-10-23T10:35:03.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T11:35:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113579952344125574"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113579952344125574",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 405,
+          "like_count": 21,
+          "quote_count": 1,
+          "reply_count": 15,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "200fo抽奖帖 抽日版普瑞巴林\n一等奖 150mg 一盒\n二等奖 75mg一盒\n三等奖 25mg一盒\n\n关注转发评论参加\n10.28由gork开奖\n（话说谁能教我gork开奖的指令。。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2113597259350974970",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2111667222565544157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111712941276049408/rn733IxD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1110,
+          "following_count": 1759,
+          "like_count": 17958,
+          "listed_count": 0,
+          "media_count": 78,
+          "tweet_count": 786
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-21T11:10:12.000Z",
+        "description": "maimai W61 /pjsk fc lv34 *5/arcara ptt13.075\n现生别拿我推内容开玩笑\n还有就是。我牛逼，找我互fo。",
+        "id": "1737792542828380160",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113586142364983702",
+        "name": "Diodes",
+        "pinned_tweet_id": "2024415527469506676",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1737792542828380160/1790479983",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111491484155543552/RNSuLdAU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 214,
+          "following_count": 581,
+          "like_count": 1695,
+          "listed_count": 0,
+          "media_count": 113,
+          "tweet_count": 1302
+        },
+        "url": "",
+        "username": "diodes67",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

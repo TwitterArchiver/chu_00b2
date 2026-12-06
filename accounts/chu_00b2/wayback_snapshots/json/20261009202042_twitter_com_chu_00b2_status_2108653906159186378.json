@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2108653906159186378",
+    "created_at": "2026-10-09T20:20:42.000Z",
+    "display_text_range": [
+      0,
+      114
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T21:20:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108653906159186378"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Angel_SaveUsAl…",
+          "end": 138,
+          "expanded_url": "https://twitter.com/Angel_SaveUsAll/status/2108614293881074133",
+          "start": 115,
+          "url": "https://t.co/SUSzNHmlRa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108653906159186378",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108614293881074133",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "今天是10月10日世界精神病日，无论你是:地雷门槛餐卷妹、哭丧右美小毒虫、去雄计划跨性别、精神病院常驻npc、县城文艺小众比、网络问卷自诊断、初四来福爱好者、吃感康可以看见爱的人，还是其他精神病，甚至是一只鸡，我都要祝你节日快乐 https://t.co/SUSzNHmlRa"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2108653906159186378",
+        "created_at": "2026-10-09T20:20:42.000Z",
+        "display_text_range": [
+          0,
+          114
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T21:20:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108653906159186378"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Angel_SaveUsAl…",
+              "end": 138,
+              "expanded_url": "https://twitter.com/Angel_SaveUsAll/status/2108614293881074133",
+              "start": 115,
+              "url": "https://t.co/SUSzNHmlRa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108653906159186378",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108614293881074133",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "今天是10月10日世界精神病日，无论你是:地雷门槛餐卷妹、哭丧右美小毒虫、去雄计划跨性别、精神病院常驻npc、县城文艺小众比、网络问卷自诊断、初四来福爱好者、吃感康可以看见爱的人，还是其他精神病，甚至是一只鸡，我都要祝你节日快乐 https://t.co/SUSzNHmlRa"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1169174984389885952",
+        "conversation_id": "2108614293881074133",
+        "created_at": "2026-10-09T17:43:18.000Z",
+        "display_text_range": [
+          0,
+          114
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T18:43:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108614293881074133"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108614293881074133",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1003,
+          "like_count": 44,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "今天是10月10日世界精神病日，无论你是:地雷门槛餐卷妹、哭丧右美小毒虫、去雄计划跨性别、精神病院常驻npc、县城文艺小众比、网络问卷自诊断、初四来福爱好者、吃感康可以看见爱的人，还是其他精神病，甚至是一只鸡，我都要祝你节日快乐"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "description": "只是一个疑似双相的蕾蕾而已捏:3\n老公 @Orange_Chr1s",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 20,
+                "username": "Orange_Chr1s"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2108653906159186378",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2107726727762022615",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077689103819345920/1ZMEmXLK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 987,
+          "following_count": 1573,
+          "like_count": 16564,
+          "listed_count": 1,
+          "media_count": 64,
+          "tweet_count": 567
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-09-04T09:07:06.000Z",
+        "description": "救贖天使 新人画师，阴湿蕾蕾 只是会吃神秘小药片💊💊噶手手🩸🔪 情绪不稳定/双相/焦虑症 舞萌 经常碎碎念EN&CN OK 日本語苦手 欢迎同类找我聊天贴贴🍥老婆@linwei130",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 91,
+                "start": 81,
+                "username": "linwei130"
+              }
+            ]
+          }
+        },
+        "id": "1169174984389885952",
+        "is_identity_verified": false,
+        "location": "New York, NY",
+        "most_recent_tweet_id": "2108614293881074133",
+        "name": "小救「无聊版」",
+        "pinned_tweet_id": "2043782475936120911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1169174984389885952/1783508953",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107508884654977024/EE8L2z8H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1745,
+          "following_count": 674,
+          "like_count": 19539,
+          "listed_count": 4,
+          "media_count": 754,
+          "tweet_count": 6367
+        },
+        "url": "",
+        "username": "Angel_SaveUsAll",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

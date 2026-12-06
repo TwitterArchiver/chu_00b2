@@ -1,0 +1,353 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114726166875791360",
+        "3_2114726166850666496"
+      ],
+      "media_source_tweet_id": [
+        "2114726181614555235",
+        "2114726181614555235"
+      ]
+    },
+    "author_id": "1932043060550242304",
+    "conversation_id": "2114768052445491256",
+    "created_at": "2026-10-26T17:16:08.000Z",
+    "display_text_range": [
+      0,
+      119
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T18:16:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114768052445491256"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1771040072252657665",
+          "start": 3,
+          "username": "hailanglan14323"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/wktAtGWimH",
+          "end": 119,
+          "expanded_url": "https://x.com/hailanglan14323/status/2114726181614555235/photo/1",
+          "media_key": "3_2114726166875791360",
+          "start": 96,
+          "url": "https://t.co/wktAtGWimH"
+        },
+        {
+          "display_url": "pic.x.com/wktAtGWimH",
+          "end": 119,
+          "expanded_url": "https://x.com/hailanglan14323/status/2114726181614555235/photo/1",
+          "media_key": "3_2114726166850666496",
+          "start": 96,
+          "url": "https://t.co/wktAtGWimH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114768052445491256",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114726166875791360"
+      },
+      {
+        "media_key": "3_2114726166850666496"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 31
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114726181614555235",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hailanglan14323: 还差3枚朋友就2000枚啦， 看朋友们这么热情，我决定再送300u， 一剑三连，关注走起，评论区随机抽取3名幸运粉丝每人送上100U🌹，注意看私信🌹 https://t.co/wktAtGWimH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2114726166875791360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVkEPpXa4AAoCgF.jpg",
+        "width": 947
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2114726166850666496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVkEPpRbgAAxEeM.jpg",
+        "width": 947
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114726166875791360",
+            "3_2114726166850666496"
+          ],
+          "media_source_tweet_id": [
+            "2114726181614555235",
+            "2114726181614555235"
+          ]
+        },
+        "author_id": "1932043060550242304",
+        "conversation_id": "2114768052445491256",
+        "created_at": "2026-10-26T17:16:08.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T18:16:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114768052445491256"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1771040072252657665",
+              "start": 3,
+              "username": "hailanglan14323"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/wktAtGWimH",
+              "end": 119,
+              "expanded_url": "https://x.com/hailanglan14323/status/2114726181614555235/photo/1",
+              "media_key": "3_2114726166875791360",
+              "start": 96,
+              "url": "https://t.co/wktAtGWimH"
+            },
+            {
+              "display_url": "pic.x.com/wktAtGWimH",
+              "end": 119,
+              "expanded_url": "https://x.com/hailanglan14323/status/2114726181614555235/photo/1",
+              "media_key": "3_2114726166850666496",
+              "start": 96,
+              "url": "https://t.co/wktAtGWimH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114768052445491256",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114726166875791360"
+          },
+          {
+            "media_key": "3_2114726166850666496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 31
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114726181614555235",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hailanglan14323: 还差3枚朋友就2000枚啦， 看朋友们这么热情，我决定再送300u， 一剑三连，关注走起，评论区随机抽取3名幸运粉丝每人送上100U🌹，注意看私信🌹 https://t.co/wktAtGWimH"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114726166875791360",
+            "3_2114726166850666496"
+          ]
+        },
+        "author_id": "1771040072252657665",
+        "conversation_id": "2114726181614555235",
+        "created_at": "2026-10-26T14:29:46.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T15:29:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114726181614555235"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wktAtGWimH",
+              "end": 98,
+              "expanded_url": "https://x.com/hailanglan14323/status/2114726181614555235/photo/1",
+              "media_key": "3_2114726166875791360",
+              "start": 75,
+              "url": "https://t.co/wktAtGWimH"
+            },
+            {
+              "display_url": "pic.x.com/wktAtGWimH",
+              "end": 98,
+              "expanded_url": "https://x.com/hailanglan14323/status/2114726181614555235/photo/1",
+              "media_key": "3_2114726166850666496",
+              "start": 75,
+              "url": "https://t.co/wktAtGWimH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114726181614555235",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114726166875791360"
+          },
+          {
+            "media_key": "3_2114726166850666496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1103,
+          "like_count": 47,
+          "quote_count": 0,
+          "reply_count": 52,
+          "retweet_count": 31
+        },
+        "reply_settings": "everyone",
+        "text": "还差3枚朋友就2000枚啦， 看朋友们这么热情，我决定再送300u， 一剑三连，关注走起，评论区随机抽取3名幸运粉丝每人送上100U🌹，注意看私信🌹 https://t.co/wktAtGWimH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2114768052445491256",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2111667222565544157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111712941276049408/rn733IxD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1103,
+          "following_count": 1760,
+          "like_count": 18162,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 829
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-22T05:04:31.000Z",
+        "description": "AI，自媒体，区块链，撬动未来",
+        "id": "1771040072252657665",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114754084947595441",
+        "name": "韭菜鸡蛋",
+        "pinned_tweet_id": "2114617395520376965",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1771040072252657665/1791175290",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1771045601675022336/43GCyBr9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2051,
+          "following_count": 1880,
+          "like_count": 450,
+          "listed_count": 0,
+          "media_count": 121,
+          "tweet_count": 1822
+        },
+        "url": "",
+        "username": "hailanglan14323",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,446 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "5G",
+          "id": "1085628093627195392",
+          "name": "5G"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      }
+    ],
+    "conversation_id": "2112433756980273182",
+    "created_at": "2026-10-20T06:40:29.000Z",
+    "display_text_range": [
+      0,
+      106
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T07:40:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112433756980273182"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2103425664754053120",
+          "start": 3,
+          "username": "NoSurpris11"
+        }
+      ],
+      "urls": [
+        {
+          "description": "https://t.me/+kRKqYzxFARs4MzE1",
+          "display_url": "t.me/+kRKqYzxFARs4M…",
+          "end": 99,
+          "expanded_url": "https://t.me/+kRKqYzxFARs4MzE1",
+          "images": [
+            {
+              "height": 320,
+              "url": "https://pbs.twimg.com/news_img/2111136730774429696/uwC0oURa?format=jpg&name=orig",
+              "width": 320
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2111136730774429696/uwC0oURa?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 76,
+          "status": 200,
+          "title": "污秽不堪的你们最可爱了！",
+          "unwound_url": "https://t.me/+kRKqYzxFARs4MzE1",
+          "url": "https://t.co/a2PKgoc7UN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112433756980273182",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112273347040223522",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @NoSurpris11: 500fo獎勵！！\n一等獎5g大麻 上海 面交！\n二等獎9.9\n三等獎5 米\n點贊❤️評論🩵轉發❣️\n➕我的tg群  https://t.co/a2PKgoc7UN\n在tg公布喔"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "5G",
+              "id": "1085628093627195392",
+              "name": "5G"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2112433756980273182",
+        "created_at": "2026-10-20T06:40:29.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T07:40:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112433756980273182"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2103425664754053120",
+              "start": 3,
+              "username": "NoSurpris11"
+            }
+          ],
+          "urls": [
+            {
+              "description": "https://t.me/+kRKqYzxFARs4MzE1",
+              "display_url": "t.me/+kRKqYzxFARs4M…",
+              "end": 99,
+              "expanded_url": "https://t.me/+kRKqYzxFARs4MzE1",
+              "images": [
+                {
+                  "height": 320,
+                  "url": "https://pbs.twimg.com/news_img/2111136730774429696/uwC0oURa?format=jpg&name=orig",
+                  "width": 320
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2111136730774429696/uwC0oURa?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 76,
+              "status": 200,
+              "title": "污秽不堪的你们最可爱了！",
+              "unwound_url": "https://t.me/+kRKqYzxFARs4MzE1",
+              "url": "https://t.co/a2PKgoc7UN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112433756980273182",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112273347040223522",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @NoSurpris11: 500fo獎勵！！\n一等獎5g大麻 上海 面交！\n二等獎9.9\n三等獎5 米\n點贊❤️評論🩵轉發❣️\n➕我的tg群  https://t.co/a2PKgoc7UN\n在tg公布喔"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2103425664754053120",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "5G",
+              "id": "1085628093627195392",
+              "name": "5G"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2112273347040223522",
+        "created_at": "2026-10-19T20:03:04.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T21:03:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112273347040223522"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "https://t.me/+kRKqYzxFARs4MzE1",
+              "display_url": "t.me/+kRKqYzxFARs4M…",
+              "end": 82,
+              "expanded_url": "https://t.me/+kRKqYzxFARs4MzE1",
+              "images": [
+                {
+                  "height": 320,
+                  "url": "https://pbs.twimg.com/news_img/2111136730774429696/uwC0oURa?format=jpg&name=orig",
+                  "width": 320
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2111136730774429696/uwC0oURa?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 59,
+              "status": 200,
+              "title": "污秽不堪的你们最可爱了！",
+              "unwound_url": "https://t.me/+kRKqYzxFARs4MzE1",
+              "url": "https://t.co/a2PKgoc7UN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112273347040223522",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 565,
+          "like_count": 17,
+          "quote_count": 1,
+          "reply_count": 7,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "500fo獎勵！！\n一等獎5g大麻 上海 面交！\n二等獎9.9\n三等獎5 米\n點贊❤️評論🩵轉發❣️\n➕我的tg群  https://t.co/a2PKgoc7UN\n在tg公布喔"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2112433756980273182",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2111667222565544157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111712941276049408/rn733IxD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1093,
+          "following_count": 1734,
+          "like_count": 17724,
+          "listed_count": 0,
+          "media_count": 75,
+          "tweet_count": 726
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-25T10:06:57.000Z",
+        "description": "前世 @naijin66998 1300fo\n尋回前世互關 \n只接純綠陪玩 請不要騷擾我謝謝",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "naijin66998"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+kRKqYzxFARs4M…",
+                "end": 23,
+                "expanded_url": "https://t.me/+kRKqYzxFARs4MzE1",
+                "start": 0,
+                "url": "https://t.co/fTkdL6Fuwn"
+              }
+            ]
+          }
+        },
+        "id": "2103425664754053120",
+        "is_identity_verified": false,
+        "location": "🚪52/520",
+        "most_recent_tweet_id": "2112299385434656842",
+        "name": "冬雪rain",
+        "pinned_tweet_id": "2111426771996516594",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103425664754053120/1790330875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112275800900956160/yV8dGfEl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 78,
+          "following_count": 50,
+          "like_count": 58,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 39
+        },
+        "url": "https://t.co/fTkdL6Fuwn",
+        "username": "NoSurpris11",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

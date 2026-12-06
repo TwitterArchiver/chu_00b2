@@ -1,0 +1,673 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+          "id": "1557696848252391426",
+          "name": "Financial Services Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Bitcoin Cryptocurrency",
+          "id": "1007360414114435072",
+          "name": "Bitcoin cryptocurrency"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cryptocurrency",
+          "id": "913142676819648512",
+          "name": "Cryptocurrencies"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Bitcoin Cryptocurrency",
+          "id": "1007360414114435072",
+          "name": "Bitcoin cryptocurrency"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1484181943616884743",
+          "name": "Cryptocoins"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cryptocurrency",
+          "id": "1492162686204854274",
+          "name": "Digital assets & cryptocurrency"
+        }
+      },
+      {
+        "domain": {
+          "description": "For cryptocurrency entities",
+          "id": "174",
+          "name": "Digital Assets & Crypto"
+        },
+        "entity": {
+          "description": "Bitcoin Cryptocurrency",
+          "id": "1007360414114435072",
+          "name": "Bitcoin cryptocurrency"
+        }
+      }
+    ],
+    "conversation_id": "2112590064312074751",
+    "created_at": "2026-10-21T15:28:21.000Z",
+    "display_text_range": [
+      24,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T16:28:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112928987244847588"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1822033708167135232",
+          "start": 0,
+          "username": "BitcoinIntelX"
+        },
+        {
+          "end": 23,
+          "id": "1934956322698436608",
+          "start": 15,
+          "username": "coldtrz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112928987244847588",
+    "in_reply_to_user_id": "1822033708167135232",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112590064312074751",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BitcoinIntelX @coldtrz BTC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 947,
+        "media_key": "3_2112590057865392128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVFtdvMWsAAZMKY.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Bitcoin Cryptocurrency",
+              "id": "1007360414114435072",
+              "name": "Bitcoin cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cryptocurrency",
+              "id": "913142676819648512",
+              "name": "Cryptocurrencies"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Bitcoin Cryptocurrency",
+              "id": "1007360414114435072",
+              "name": "Bitcoin cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1484181943616884743",
+              "name": "Cryptocoins"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cryptocurrency",
+              "id": "1492162686204854274",
+              "name": "Digital assets & cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "For cryptocurrency entities",
+              "id": "174",
+              "name": "Digital Assets & Crypto"
+            },
+            "entity": {
+              "description": "Bitcoin Cryptocurrency",
+              "id": "1007360414114435072",
+              "name": "Bitcoin cryptocurrency"
+            }
+          }
+        ],
+        "conversation_id": "2112590064312074751",
+        "created_at": "2026-10-21T15:28:21.000Z",
+        "display_text_range": [
+          24,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T16:28:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112928987244847588"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1822033708167135232",
+              "start": 0,
+              "username": "BitcoinIntelX"
+            },
+            {
+              "end": 23,
+              "id": "1934956322698436608",
+              "start": 15,
+              "username": "coldtrz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112928987244847588",
+        "in_reply_to_user_id": "1822033708167135232",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112590064312074751",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BitcoinIntelX @coldtrz BTC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112590057865392128"
+          ]
+        },
+        "author_id": "1822033708167135232",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Bitcoin Cryptocurrency",
+              "id": "1007360414114435072",
+              "name": "Bitcoin cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cryptocurrency",
+              "id": "913142676819648512",
+              "name": "Cryptocurrencies"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Stocks",
+              "id": "847894852779900928",
+              "name": "Stocks & indices"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cryptocurrency",
+              "id": "913142676819648512",
+              "name": "Cryptocurrencies"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Bitcoin Cryptocurrency",
+              "id": "1007360414114435072",
+              "name": "Bitcoin cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1301195966125494272",
+              "name": "$BTC"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1484181943616884743",
+              "name": "Cryptocoins"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491481998862348291",
+              "name": "Digital asset industry"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cryptocurrency",
+              "id": "1492162686204854274",
+              "name": "Digital assets & cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of stocks, e.g., $TRX, $QQQ",
+              "id": "166",
+              "name": "Stocks"
+            },
+            "entity": {
+              "id": "1301195966125494272",
+              "name": "$BTC"
+            }
+          },
+          {
+            "domain": {
+              "description": "For cryptocurrency entities",
+              "id": "174",
+              "name": "Digital Assets & Crypto"
+            },
+            "entity": {
+              "description": "Bitcoin Cryptocurrency",
+              "id": "1007360414114435072",
+              "name": "Bitcoin cryptocurrency"
+            }
+          }
+        ],
+        "conversation_id": "2112590064312074751",
+        "created_at": "2026-10-20T17:01:36.000Z",
+        "display_text_range": [
+          0,
+          277
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T18:01:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112590064312074751"
+        ],
+        "entities": {
+          "cashtags": [
+            {
+              "end": 18,
+              "start": 14,
+              "tag": "BTC"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 183,
+              "id": "1934956322698436608",
+              "start": 175,
+              "username": "coldtrz"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TV7F4HwqQ9",
+              "end": 301,
+              "expanded_url": "https://x.com/BitcoinIntelX/status/2112590064312074751/photo/1",
+              "media_key": "3_2112590057865392128",
+              "start": 278,
+              "url": "https://t.co/TV7F4HwqQ9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112590064312074751",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2112590057865392128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "cashtags": [
+              {
+                "end": 18,
+                "start": 14,
+                "tag": "BTC"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 183,
+                "id": "1934956322698436608",
+                "start": 175,
+                "username": "coldtrz"
+              }
+            ]
+          },
+          "text": "Giving away 1 $BTC to a random person!\n\nAs promised, I’m sending 1 BTC (~$82,000) to one lucky follower.\n\nLike, retweet and comment 'BTC' to enter.\n\n* If you’re not following @coldtrz you will be disqualified.\n\nWinner announced in 24h! \n\nComments will be locked after 24 hours, the winner will be announced.\n\nGood luck everyone!"
+        },
+        "paid_partnership": true,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 35,
+          "impression_count": 22663,
+          "like_count": 436,
+          "quote_count": 9,
+          "reply_count": 403,
+          "retweet_count": 331
+        },
+        "reply_settings": "everyone",
+        "text": "Giving away 1 $BTC to a random person!\n\nAs promised, I’m sending 1 BTC (~$82,000) to one lucky follower.\n\nLike, retweet and comment 'BTC' to enter.\n\n* If you’re not following @coldtrz you will be disqualified.\n\nWinner announced in 24h! \n\nComments will be locked after 24 hours, https://t.co/TV7F4HwqQ9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2112928987244847588",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2111667222565544157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111712941276049408/rn733IxD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1098,
+          "following_count": 1745,
+          "like_count": 17898,
+          "listed_count": 0,
+          "media_count": 75,
+          "tweet_count": 754
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-09T22:14:38.000Z",
+        "description": "Independent Bitcoin research and market intelligence platform delivering timely insights. DM for business 💌",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/BitcoinIntelX",
+                "end": 23,
+                "expanded_url": "https://t.me/BitcoinIntelX",
+                "start": 0,
+                "url": "https://t.co/MfcqJk1YEz"
+              }
+            ]
+          }
+        },
+        "id": "1822033708167135232",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112926358070333823",
+        "name": "Bitcoin Intelligence",
+        "pinned_tweet_id": "2074631898937135142",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1822033708167135232/1775401451",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040807721713250306/bKpJxtYd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 154779,
+          "following_count": 7,
+          "like_count": 2659,
+          "listed_count": 66,
+          "media_count": 903,
+          "tweet_count": 3163
+        },
+        "url": "https://t.co/MfcqJk1YEz",
+        "username": "BitcoinIntelX",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T12:51:41.000Z",
+        "description": "Crypto since 2017 | Top memecoin caller 🧊 | Made over 7 figures trading | Sharing my alpha for free",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/coldsdiary",
+                "end": 23,
+                "expanded_url": "https://t.me/coldsdiary",
+                "start": 0,
+                "url": "https://t.co/mwQfLONprh"
+              }
+            ]
+          }
+        },
+        "id": "1934956322698436608",
+        "is_identity_verified": false,
+        "location": "my group ➤",
+        "most_recent_tweet_id": "2112907868915830897",
+        "name": "cold",
+        "pinned_tweet_id": "2083498749603483723",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934956322698436608/1788705899",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077791457545527296/RW8FZlXM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 81877,
+          "following_count": 879,
+          "like_count": 49779,
+          "listed_count": 163,
+          "media_count": 1494,
+          "tweet_count": 13468
+        },
+        "url": "https://t.co/mwQfLONprh",
+        "username": "coldtrz",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

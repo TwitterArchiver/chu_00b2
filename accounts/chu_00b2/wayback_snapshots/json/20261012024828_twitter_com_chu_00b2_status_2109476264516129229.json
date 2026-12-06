@@ -1,0 +1,328 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2109224969137693141",
+    "created_at": "2026-10-12T02:48:28.000Z",
+    "display_text_range": [
+      23,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T03:48:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109476264516129229"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2025104576224055296",
+          "start": 0,
+          "username": "CYan4359"
+        },
+        {
+          "end": 22,
+          "id": "1983359600238964736",
+          "start": 10,
+          "username": "OvO_wwwwwww"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109476264516129229",
+    "in_reply_to_user_id": "2025104576224055296",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109330212370727140",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@CYan4359 @OvO_wwwwwww 除非包吃包住（"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2109224969137693141",
+        "created_at": "2026-10-12T02:48:28.000Z",
+        "display_text_range": [
+          23,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T03:48:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109476264516129229"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2025104576224055296",
+              "start": 0,
+              "username": "CYan4359"
+            },
+            {
+              "end": 22,
+              "id": "1983359600238964736",
+              "start": 10,
+              "username": "OvO_wwwwwww"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109476264516129229",
+        "in_reply_to_user_id": "2025104576224055296",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109330212370727140",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CYan4359 @OvO_wwwwwww 除非包吃包住（"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025104576224055296",
+        "conversation_id": "2109224969137693141",
+        "created_at": "2026-10-11T17:08:06.000Z",
+        "display_text_range": [
+          13,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T18:08:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109330212370727140"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1983359600238964736",
+              "start": 0,
+              "username": "OvO_wwwwwww"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109330212370727140",
+        "in_reply_to_user_id": "1983359600238964736",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 279,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109224969137693141",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@OvO_wwwwwww （笑）你知道的 兽人永不为奴"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3\n老公 @Orange_Chr1s",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 20,
+                "username": "Orange_Chr1s"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2109476264516129229",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2107726727762022615",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077689103819345920/1ZMEmXLK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 990,
+          "following_count": 1599,
+          "like_count": 17050,
+          "listed_count": 1,
+          "media_count": 64,
+          "tweet_count": 594
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-21T07:05:39.000Z",
+        "description": "可惜流年、忧愁风雨，树犹如此！\n倩何人换取、红巾翠袖，揾英雄泪！\n@emiliaino42977 我的可爱橘猫\n@Amakawa_Miu 我的黏人雪狐",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 48,
+                "start": 33,
+                "username": "emiliaino42977"
+              },
+              {
+                "end": 68,
+                "start": 56,
+                "username": "Amakawa_Miu"
+              }
+            ]
+          }
+        },
+        "id": "2025104576224055296",
+        "is_identity_verified": false,
+        "location": "关河冷落，残照当楼",
+        "most_recent_tweet_id": "2109473488381804872",
+        "name": "辰宴",
+        "pinned_tweet_id": "2060935524886691933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025104576224055296/1773069950",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025104786207772674/QUvX8qXf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 49,
+          "following_count": 51,
+          "like_count": 1109,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 1877
+        },
+        "url": "",
+        "username": "CYan4359",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-29T02:26:06.000Z",
+        "description": "Unus pro omnibus, omnes pro uno",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/OvO_wwwwwww",
+                "end": 23,
+                "expanded_url": "http://t.me/OvO_wwwwwww",
+                "start": 0,
+                "url": "https://t.co/RLRzXwiPAK"
+              }
+            ]
+          }
+        },
+        "id": "1983359600238964736",
+        "is_identity_verified": false,
+        "location": "🇨🇦女装直男，bio太长是男同的象征所以写在这",
+        "most_recent_tweet_id": "2109466349311234101",
+        "name": "清淼QINGMIAO",
+        "pinned_tweet_id": "2032817409736732786",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983359600238964736/1773864487",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105528739824029696/AUUQqJJF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1164,
+          "following_count": 5497,
+          "like_count": 15272,
+          "listed_count": 0,
+          "media_count": 70,
+          "tweet_count": 1759
+        },
+        "url": "https://t.co/RLRzXwiPAK",
+        "username": "OvO_wwwwwww",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

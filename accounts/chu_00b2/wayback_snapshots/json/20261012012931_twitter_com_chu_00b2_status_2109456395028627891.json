@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2109456395028627891",
+    "created_at": "2026-10-12T01:29:31.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T02:29:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109456395028627891"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1875215593688977408",
+          "start": 3,
+          "username": "tbh2337"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109456395028627891",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 17
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109239030307254486",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tbh2337: 转发点赞评论参加，抽三个奖，一等奖泰补两盒，二等奖泰补一盒，三等奖泰补一板，参照上一条的参加数量，这里是momo,泰补这一批目前还有半年有效期，做个活动吧，泰补还有50盒，200现货,艾斯妥凝胶现货135,诺坤复90现货，tg或者私信,返图在转发，活动…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 960,
+        "media_key": "3_2109238998111793152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUWFsYzasAABodl.jpg",
+        "width": 1280
+      },
+      {
+        "height": 1544,
+        "media_key": "3_2109239019196534785",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUWFtnWaUAEBu5u.jpg",
+        "width": 1102
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2109456395028627891",
+        "created_at": "2026-10-12T01:29:31.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T02:29:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109456395028627891"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1875215593688977408",
+              "start": 3,
+              "username": "tbh2337"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109456395028627891",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109239030307254486",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tbh2337: 转发点赞评论参加，抽三个奖，一等奖泰补两盒，二等奖泰补一盒，三等奖泰补一板，参照上一条的参加数量，这里是momo,泰补这一批目前还有半年有效期，做个活动吧，泰补还有50盒，200现货,艾斯妥凝胶现货135,诺坤复90现货，tg或者私信,返图在转发，活动…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109238998111793152",
+            "3_2109239019196534785"
+          ]
+        },
+        "author_id": "1875215593688977408",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2109239030307254486",
+        "created_at": "2026-10-11T11:05:47.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T12:04:48.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109238782625227016",
+          "2109239030307254486"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QEf5kYsWPe",
+              "end": 161,
+              "expanded_url": "https://x.com/tbh2337/status/2109239030307254486/photo/1",
+              "media_key": "3_2109238998111793152",
+              "start": 138,
+              "url": "https://t.co/QEf5kYsWPe"
+            },
+            {
+              "display_url": "pic.x.com/QEf5kYsWPe",
+              "end": 161,
+              "expanded_url": "https://x.com/tbh2337/status/2109239030307254486/photo/1",
+              "media_key": "3_2109239019196534785",
+              "start": 138,
+              "url": "https://t.co/QEf5kYsWPe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109239030307254486",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109238998111793152"
+          },
+          {
+            "media_key": "3_2109239019196534785"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 558,
+          "like_count": 25,
+          "quote_count": 0,
+          "reply_count": 14,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "转发点赞评论参加，抽三个奖，一等奖泰补两盒，二等奖泰补一盒，三等奖泰补一板，参照上一条的参加数量，这里是momo,泰补这一批目前还有半年有效期，做个活动吧，泰补还有50盒，200现货,艾斯妥凝胶现货135,诺坤复90现货，tg或者私信,返图在转发，活动一个星期到10月18日 https://t.co/QEf5kYsWPe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3\n老公 @Orange_Chr1s",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 20,
+                "username": "Orange_Chr1s"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2109456395028627891",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2107726727762022615",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077689103819345920/1ZMEmXLK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 991,
+          "following_count": 1599,
+          "like_count": 17004,
+          "listed_count": 1,
+          "media_count": 64,
+          "tweet_count": 591
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-03T16:20:26.000Z",
+        "description": "三年老朋友，很靠谱，只做正规进口拜耳泰国 Bayer thailand产品，合法合规，热爱生活，日常，tg是https://t.co/oPA08WKiEr",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/tbh2337",
+                "end": 77,
+                "expanded_url": "http://t.me/tbh2337",
+                "start": 54,
+                "url": "https://t.co/oPA08WKiEr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/tbh2337",
+                "end": 23,
+                "expanded_url": "http://t.me/tbh2337",
+                "start": 0,
+                "url": "https://t.co/oPA08WKiEr"
+              }
+            ]
+          }
+        },
+        "id": "1875215593688977408",
+        "is_identity_verified": false,
+        "location": "曼谷",
+        "most_recent_tweet_id": "2109239030307254486",
+        "name": "乇乇 momo 🍥🏳️‍⚧️ 糖商 泰补 艾斯妥凝胶 诺坤复",
+        "pinned_tweet_id": "2041741807445537168",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1875215593688977408/1735932780",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1875240102999588864/cyvcGyu0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1910,
+          "following_count": 1607,
+          "like_count": 253,
+          "listed_count": 5,
+          "media_count": 72,
+          "tweet_count": 127
+        },
+        "url": "https://t.co/oPA08WKiEr",
+        "username": "tbh2337",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

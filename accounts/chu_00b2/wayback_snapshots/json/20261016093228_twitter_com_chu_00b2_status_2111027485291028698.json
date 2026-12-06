@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2110586917293371786",
+    "created_at": "2026-10-16T09:32:28.000Z",
+    "display_text_range": [
+      13,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T10:32:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111027485291028698"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2083292041057120256",
+          "start": 0,
+          "username": "misakinae37"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111027485291028698",
+    "in_reply_to_user_id": "2083292041057120256",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110586917293371786",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@misakinae37 wok刷到原主了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2110586909013716993",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUpPnINaMAE3QxH.jpg",
+        "width": 1345
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2110586917293371786",
+        "created_at": "2026-10-16T09:32:28.000Z",
+        "display_text_range": [
+          13,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T10:32:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111027485291028698"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2083292041057120256",
+              "start": 0,
+              "username": "misakinae37"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111027485291028698",
+        "in_reply_to_user_id": "2083292041057120256",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110586917293371786",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@misakinae37 wok刷到原主了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110586909013716993"
+          ]
+        },
+        "author_id": "2083292041057120256",
+        "conversation_id": "2110586917293371786",
+        "created_at": "2026-10-15T04:21:48.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T05:21:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110586917293371786"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/D5CqwonhyC",
+              "end": 97,
+              "expanded_url": "https://x.com/misakinae37/status/2110586917293371786/photo/1",
+              "media_key": "3_2110586909013716993",
+              "start": 74,
+              "url": "https://t.co/D5CqwonhyC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110586917293371786",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110586909013716993"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 2639,
+          "like_count": 58,
+          "quote_count": 0,
+          "reply_count": 18,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "谁想看徐师傅最新的一期逆天视频，可以私信我要原片，只要十块钱哦不需要给徐师傅充电，因为故事的主角就是我呀，我就是那个穿蕾服的，还能和故事人物互动哦 https://t.co/D5CqwonhyC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2111027485291028698",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2110059270805057982",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077689103819345920/1ZMEmXLK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1073,
+          "following_count": 1663,
+          "like_count": 17432,
+          "listed_count": 1,
+          "media_count": 69,
+          "tweet_count": 663
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-31T20:45:50.000Z",
+        "description": "三崎，04，175cm55kg，🚪58，长发男娘喜欢被当女的，只想过幸福的生活，成分很复杂",
+        "id": "2083292041057120256",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111026938005635514",
+        "name": "三崎南枳",
+        "pinned_tweet_id": "2110586917293371786",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083293219786559488/D_PmG2-k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 780,
+          "following_count": 367,
+          "like_count": 4090,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 1045
+        },
+        "url": "",
+        "username": "misakinae37",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

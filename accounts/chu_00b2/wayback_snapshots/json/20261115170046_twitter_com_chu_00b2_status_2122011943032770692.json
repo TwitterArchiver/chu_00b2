@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122011931976552448"
+      ]
+    },
+    "author_id": "1932043060550242304",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2122011943032770692",
+    "created_at": "2026-11-15T17:00:46.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T18:00:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122011943032770692"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 43,
+          "id": "1790388575965741056",
+          "start": 34,
+          "username": "253aidao"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/yzTMjjve1X",
+          "end": 67,
+          "expanded_url": "https://x.com/chu_00b2/status/2122011943032770692/photo/1",
+          "media_key": "3_2122011931976552448",
+          "start": 44,
+          "url": "https://t.co/yzTMjjve1X"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122011943032770692",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2122011931976552448"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "非常好253姐姐，请我吃饭和蛋糕了喵，可惜饭忘记拍了，也是很美味呀 @253aidao https://t.co/yzTMjjve1X"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2122011931976552448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXLmm_aaUAAjCLn.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122011931976552448"
+          ]
+        },
+        "author_id": "1932043060550242304",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2122011943032770692",
+        "created_at": "2026-11-15T17:00:46.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T18:00:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122011943032770692"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 43,
+              "id": "1790388575965741056",
+              "start": 34,
+              "username": "253aidao"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/yzTMjjve1X",
+              "end": 67,
+              "expanded_url": "https://x.com/chu_00b2/status/2122011943032770692/photo/1",
+              "media_key": "3_2122011931976552448",
+              "start": 44,
+              "url": "https://t.co/yzTMjjve1X"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122011943032770692",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122011931976552448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "非常好253姐姐，请我吃饭和蛋糕了喵，可惜饭忘记拍了，也是很美味呀 @253aidao https://t.co/yzTMjjve1X"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2122011943032770692",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2111667222565544157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117153574304247808/zZaeqIJl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1115,
+          "following_count": 1830,
+          "like_count": 19415,
+          "listed_count": 1,
+          "media_count": 91,
+          "tweet_count": 980
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-14T14:28:05.000Z",
+        "description": "Bus fan🚌/ESFJ/06年巨蟹老阿姨/全国随机刷新/热爱旅行🏖️/减肥为了更好的自己🥰/负岁时建模失败🦧 /不友善对待所有人/支持沪人治沪/大上海主义/奥地利学派/热爱海派文化/三林城卢湾难民😭/正在学习小提琴和萨克斯/邦c东方c芳文推/百合赛高/想交朋友喵👉👈/互fo喵",
+        "id": "1790388575965741056",
+        "is_identity_verified": false,
+        "location": "Setagaya-ku, Tokyo",
+        "most_recent_tweet_id": "2120129668099813812",
+        "name": "253R",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1790388575965741056/1721490877",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1814690232941617153/BiEagKnr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 224,
+          "following_count": 3459,
+          "like_count": 45,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 106
+        },
+        "url": "",
+        "username": "253aidao",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

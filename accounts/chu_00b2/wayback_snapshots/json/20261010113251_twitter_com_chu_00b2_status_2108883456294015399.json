@@ -1,0 +1,357 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2108883456294015399",
+    "created_at": "2026-10-10T11:32:51.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T12:32:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108883456294015399"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1875471329375440896",
+          "start": 3,
+          "username": "tbh2318"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co/gXlN",
+          "end": 139,
+          "start": 122,
+          "url": "https://t.co/gXlN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108883456294015399",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108839719606096266",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tbh2318: 转发评论点赞参加抽奖，抽三个，一等奖诺坤复两盒，二等奖诺坤复一盒，三等奖爱斯妥凝胶一盒，包括上一条也算，现货（泰补，爱斯妥凝胶，诺坤复）老板这爱斯妥凝胶怎么卖？125，满500送鲨鲨吗？送，规矩立住了，路才能越走越宽 https://t.co/gXlN…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 960,
+        "media_key": "3_2108839655135424512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUQafkSasAAm488.jpg",
+        "width": 1280
+      },
+      {
+        "height": 1585,
+        "media_key": "3_2108839684931817473",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUQahTSbkAEoaAG.jpg",
+        "width": 1136
+      },
+      {
+        "height": 854,
+        "media_key": "3_2108839701268590592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUQaiQJa8AA3wgk.jpg",
+        "width": 1280
+      },
+      {
+        "height": 1027,
+        "media_key": "3_2108839710194032640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUQaixZaYAA6iz5.jpg",
+        "width": 1465
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2108883456294015399",
+        "created_at": "2026-10-10T11:32:51.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T12:32:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108883456294015399"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1875471329375440896",
+              "start": 3,
+              "username": "tbh2318"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co/gXlN",
+              "end": 139,
+              "start": 122,
+              "url": "https://t.co/gXlN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108883456294015399",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108839719606096266",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tbh2318: 转发评论点赞参加抽奖，抽三个，一等奖诺坤复两盒，二等奖诺坤复一盒，三等奖爱斯妥凝胶一盒，包括上一条也算，现货（泰补，爱斯妥凝胶，诺坤复）老板这爱斯妥凝胶怎么卖？125，满500送鲨鲨吗？送，规矩立住了，路才能越走越宽 https://t.co/gXlN…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108839655135424512",
+            "3_2108839684931817473",
+            "3_2108839701268590592",
+            "3_2108839710194032640"
+          ]
+        },
+        "author_id": "1875471329375440896",
+        "conversation_id": "2108839719606096266",
+        "created_at": "2026-10-10T08:39:04.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T09:37:58.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108839442861752664",
+          "2108839719606096266"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gXlN9qEn70",
+              "end": 132,
+              "expanded_url": "https://x.com/tbh2318/status/2108839719606096266/photo/1",
+              "media_key": "3_2108839655135424512",
+              "start": 109,
+              "url": "https://t.co/gXlN9qEn70"
+            },
+            {
+              "display_url": "pic.x.com/gXlN9qEn70",
+              "end": 132,
+              "expanded_url": "https://x.com/tbh2318/status/2108839719606096266/photo/1",
+              "media_key": "3_2108839684931817473",
+              "start": 109,
+              "url": "https://t.co/gXlN9qEn70"
+            },
+            {
+              "display_url": "pic.x.com/gXlN9qEn70",
+              "end": 132,
+              "expanded_url": "https://x.com/tbh2318/status/2108839719606096266/photo/1",
+              "media_key": "3_2108839701268590592",
+              "start": 109,
+              "url": "https://t.co/gXlN9qEn70"
+            },
+            {
+              "display_url": "pic.x.com/gXlN9qEn70",
+              "end": 132,
+              "expanded_url": "https://x.com/tbh2318/status/2108839719606096266/photo/1",
+              "media_key": "3_2108839710194032640",
+              "start": 109,
+              "url": "https://t.co/gXlN9qEn70"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108839719606096266",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108839655135424512"
+          },
+          {
+            "media_key": "3_2108839684931817473"
+          },
+          {
+            "media_key": "3_2108839701268590592"
+          },
+          {
+            "media_key": "3_2108839710194032640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 251,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "转发评论点赞参加抽奖，抽三个，一等奖诺坤复两盒，二等奖诺坤复一盒，三等奖爱斯妥凝胶一盒，包括上一条也算，现货（泰补，爱斯妥凝胶，诺坤复）老板这爱斯妥凝胶怎么卖？125，满500送鲨鲨吗？送，规矩立住了，路才能越走越宽 https://t.co/gXlN9qEn70"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "description": "只是一个疑似双相的蕾蕾而已捏:3\n老公 @Orange_Chr1s",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 20,
+                "username": "Orange_Chr1s"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2108883456294015399",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2107726727762022615",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077689103819345920/1ZMEmXLK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 988,
+          "following_count": 1591,
+          "like_count": 16673,
+          "listed_count": 1,
+          "media_count": 64,
+          "tweet_count": 576
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-04T09:17:37.000Z",
+        "description": "97年大龄mtf，长居🇹🇭,tg是https://t.co/3lDzgyd6pf",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/tbh2318",
+                "end": 40,
+                "expanded_url": "http://t.me/tbh2318",
+                "start": 17,
+                "url": "https://t.co/3lDzgyd6pf"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/tbh2318",
+                "end": 23,
+                "expanded_url": "http://t.me/tbh2318",
+                "start": 0,
+                "url": "https://t.co/3lDzgyd6pf"
+              }
+            ]
+          }
+        },
+        "id": "1875471329375440896",
+        "is_identity_verified": false,
+        "location": "Bangkok",
+        "most_recent_tweet_id": "2108839719606096266",
+        "name": "乇乇 momo 糖商 🏳️‍⚧️🍥 泰补 诺坤复 艾斯妥凝胶",
+        "pinned_tweet_id": "2015750739793224183",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1875471329375440896/1759341416",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1973446999782596613/lAS5HqCx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 981,
+          "following_count": 1187,
+          "like_count": 63,
+          "listed_count": 4,
+          "media_count": 17,
+          "tweet_count": 57
+        },
+        "url": "https://t.co/3lDzgyd6pf",
+        "username": "tbh2318",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

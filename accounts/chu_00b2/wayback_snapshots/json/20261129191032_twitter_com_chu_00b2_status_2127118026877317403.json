@@ -1,0 +1,470 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2127058502002823276",
+    "created_at": "2026-11-29T19:10:32.000Z",
+    "display_text_range": [
+      73,
+      126
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T20:10:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127118026877317403"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1750466202462474240",
+          "start": 0,
+          "username": "Shiroha_baiyu"
+        },
+        {
+          "end": 28,
+          "id": "1506577819886784514",
+          "start": 15,
+          "username": "LuLuLuShShSh"
+        },
+        {
+          "end": 42,
+          "id": "1545782617240653825",
+          "start": 29,
+          "username": "Orange_Chr1s"
+        },
+        {
+          "end": 59,
+          "id": "2114327733241352192",
+          "start": 43,
+          "username": "KurosakiShinori"
+        },
+        {
+          "end": 72,
+          "id": "1585145286598483968",
+          "start": 60,
+          "username": "lianyiganyu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127118026877317403",
+    "in_reply_to_user_id": "1750466202462474240",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127106913179415014",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Shiroha_baiyu @LuLuLuShShSh @Orange_Chr1s @KurosakiShinori @lianyiganyu 就吞这么点就算了还要说饭饭还要骂我，迟早要死的这家伙，早就看出来了，迟早会自杀，但是就吞那么点是真的很蠢货"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2127058502002823276",
+        "created_at": "2026-11-29T19:10:32.000Z",
+        "display_text_range": [
+          73,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T20:10:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127118026877317403"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1750466202462474240",
+              "start": 0,
+              "username": "Shiroha_baiyu"
+            },
+            {
+              "end": 28,
+              "id": "1506577819886784514",
+              "start": 15,
+              "username": "LuLuLuShShSh"
+            },
+            {
+              "end": 42,
+              "id": "1545782617240653825",
+              "start": 29,
+              "username": "Orange_Chr1s"
+            },
+            {
+              "end": 59,
+              "id": "2114327733241352192",
+              "start": 43,
+              "username": "KurosakiShinori"
+            },
+            {
+              "end": 72,
+              "id": "1585145286598483968",
+              "start": 60,
+              "username": "lianyiganyu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127118026877317403",
+        "in_reply_to_user_id": "1750466202462474240",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127106913179415014",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Shiroha_baiyu @LuLuLuShShSh @Orange_Chr1s @KurosakiShinori @lianyiganyu 就吞这么点就算了还要说饭饭还要骂我，迟早要死的这家伙，早就看出来了，迟早会自杀，但是就吞那么点是真的很蠢货"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1750466202462474240",
+        "conversation_id": "2127058502002823276",
+        "created_at": "2026-11-29T18:26:22.000Z",
+        "display_text_range": [
+          68,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T19:26:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127106913179415014"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1506577819886784514",
+              "start": 0,
+              "username": "LuLuLuShShSh"
+            },
+            {
+              "end": 23,
+              "id": "1932043060550242304",
+              "start": 14,
+              "username": "chu_00b2"
+            },
+            {
+              "end": 37,
+              "id": "1545782617240653825",
+              "start": 24,
+              "username": "Orange_Chr1s"
+            },
+            {
+              "end": 54,
+              "id": "2114327733241352192",
+              "start": 38,
+              "username": "KurosakiShinori"
+            },
+            {
+              "end": 67,
+              "id": "1585145286598483968",
+              "start": 55,
+              "username": "lianyiganyu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127106913179415014",
+        "in_reply_to_user_id": "1506577819886784514",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127090333783863329",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LuLuLuShShSh @chu_00b2 @Orange_Chr1s @KurosakiShinori @lianyiganyu sns这么多的话其实不好说的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2127118026877317403",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2111667222565544157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117153574304247808/zZaeqIJl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1096,
+          "following_count": 1819,
+          "like_count": 19215,
+          "listed_count": 1,
+          "media_count": 91,
+          "tweet_count": 991
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-25T10:30:46.000Z",
+        "description": "大家好！我是白羽喵 /\n MTF🏳️‍⚧️ 重焦重抑 家暴党 oder💊 自残🔪 自伤 想自杀... /\n音游入 舞萌dx 节奏大师 OSU mania 4k 世界计划 原神 Milthm Malody Etterna  Minecraft / \n生产日期2011.12.18 广西南宁 / \n可以互fo哦",
+        "id": "1750466202462474240",
+        "is_identity_verified": false,
+        "location": "广西南宁",
+        "most_recent_tweet_id": "2127110727563387237",
+        "name": "Shiroha_白羽🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1750466202462474240/1762667536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987397479411703808/sjuw0v_T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 616,
+          "following_count": 604,
+          "like_count": 2700,
+          "listed_count": 2,
+          "media_count": 39,
+          "tweet_count": 1064
+        },
+        "url": "",
+        "username": "Shiroha_baiyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-23T10:25:43.000Z",
+        "description": "2000生雄性哥布林，LGBTQ友好……本该是这样的。\n无证HRT启动：2026.07，已满26周岁的大龄家暴天残党mtf。\n可能已经抑郁了，但没去诊断；期待世界的回响，请以一场意外的形式使我安眠。\n目前还在玩的游戏：明日方舟，赛马娘，雀魂，fgo（b服）。\n\n游戏剧情可以跳过，人生……能跳过吗？",
+        "id": "1506577819886784514",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127090333783863329",
+        "name": "LuLuLu🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1506577819886784514/1765653798",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999923087735951362/3uNl04jp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1115,
+          "following_count": 1027,
+          "like_count": 68,
+          "listed_count": 2,
+          "media_count": 9,
+          "tweet_count": 1057
+        },
+        "url": "",
+        "username": "LuLuLuShShSh",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-09T14:51:23.000Z",
+        "description": "Eng beginner || @TheMidnightLA\n\n🍔麦门永存🍔‖ 🍟薯条脑袋🍟 ‖ 不听歌就会死掉 7*24听着歌 ‖ Cantonese 广东 || 06 ‖ 重度抑郁 OD ‖ 休过两年学 ‖ 友跨顺南🍥|| 不键政\n\n对我很好的人 @fan_rbq",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "TheMidnightLA"
+              },
+              {
+                "end": 134,
+                "start": 126,
+                "username": "fan_rbq"
+              }
+            ]
+          }
+        },
+        "id": "1545782617240653825",
+        "is_identity_verified": false,
+        "location": "任何地方",
+        "most_recent_tweet_id": "2127072041333608694",
+        "name": "MysticOrange🌆",
+        "pinned_tweet_id": "2058266210274541676",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545782617240653825/1786141615",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054512075079315458/0_zVXT1E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 203,
+          "following_count": 171,
+          "like_count": 14291,
+          "listed_count": 0,
+          "media_count": 413,
+          "tweet_count": 4845
+        },
+        "url": "",
+        "username": "Orange_Chr1s",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-25T12:09:05.000Z",
+        "description": "只是没有能力的代达洛斯/伊卡洛斯",
+        "id": "2114327733241352192",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127117652208603515",
+        "name": "黒崎しの",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116575740510806016/p9IP9Kku_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 62,
+          "following_count": 121,
+          "like_count": 2451,
+          "listed_count": 1,
+          "media_count": 31,
+          "tweet_count": 250
+        },
+        "url": "",
+        "username": "KurosakiShinori",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-26T05:44:48.000Z",
+        "description": "本号为多人操作账号｜自杀报警求助、救助合作、提供资源（如工作岗位、住处)，申请成为危机干预志愿者（需要相关专业或经历，若无，可先看《助人技术》等书籍），可直接私信本号，或私信小组telegram账号https://t.co/qgwRSeN56m｜小组telegram频道https://t.co/BKQPZ0tsSi",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/lianyiganyu",
+                "end": 122,
+                "expanded_url": "http://t.me/lianyiganyu",
+                "start": 99,
+                "url": "https://t.co/qgwRSeN56m"
+              },
+              {
+                "display_url": "t.me/lianyixiaozu",
+                "end": 158,
+                "expanded_url": "https://t.me/lianyixiaozu",
+                "start": 135,
+                "url": "https://t.co/BKQPZ0tsSi"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "zhuanlan.zhihu.com/p/12543045359?…",
+                "end": 23,
+                "expanded_url": "https://zhuanlan.zhihu.com/p/12543045359?utm_psn=1855828674772881408",
+                "start": 0,
+                "url": "https://t.co/zkUVQf7Yqi"
+              }
+            ]
+          }
+        },
+        "id": "1585145286598483968",
+        "is_identity_verified": true,
+        "location": "武汉",
+        "most_recent_tweet_id": "2127026205748760838",
+        "name": "涟漪危机干预小组",
+        "pinned_tweet_id": "1883892557207470495",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1732688890908307456/9XC7jh08_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4750,
+          "following_count": 6,
+          "like_count": 108,
+          "listed_count": 5,
+          "media_count": 40,
+          "tweet_count": 331
+        },
+        "url": "https://t.co/zkUVQf7Yqi",
+        "username": "lianyiganyu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

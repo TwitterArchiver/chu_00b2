@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2110559652937425062",
+    "created_at": "2026-10-15T02:33:28.000Z",
+    "display_text_range": [
+      0,
+      89
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T03:33:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110559652937425062"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 89,
+          "id": "1720665183188922368",
+          "start": 84,
+          "username": "grok"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/crushon0910/st…",
+          "end": 113,
+          "expanded_url": "https://twitter.com/crushon0910/status/2110355564685656158",
+          "start": 90,
+          "url": "https://t.co/qFPaHyY9GG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110559652937425062",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110355564685656158",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这个账户的所有帖子和回复分析后。请写下以下内容 性别： 实际年龄： 心理年龄： 兴趣及爱好： 性格： 优点： 缺点： 智商： 适合咱的词： 疯狂程度 (1~100)：\n@grok https://t.co/qFPaHyY9GG"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2110559652937425062",
+        "created_at": "2026-10-15T02:33:28.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T03:33:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110559652937425062"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 89,
+              "id": "1720665183188922368",
+              "start": 84,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/crushon0910/st…",
+              "end": 113,
+              "expanded_url": "https://twitter.com/crushon0910/status/2110355564685656158",
+              "start": 90,
+              "url": "https://t.co/qFPaHyY9GG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110559652937425062",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110355564685656158",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这个账户的所有帖子和回复分析后。请写下以下内容 性别： 实际年龄： 心理年龄： 兴趣及爱好： 性格： 优点： 缺点： 智商： 适合咱的词： 疯狂程度 (1~100)：\n@grok https://t.co/qFPaHyY9GG"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1928052064728535049",
+        "conversation_id": "2110355564685656158",
+        "created_at": "2026-10-14T13:02:29.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T14:02:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110355564685656158"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 89,
+              "id": "1720665183188922368",
+              "start": 84,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/_korekuni_ryuj…",
+              "end": 113,
+              "expanded_url": "https://twitter.com/_korekuni_ryuji/status/2110060302448709720",
+              "start": 90,
+              "url": "https://t.co/ZBHdW1Trxq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110355564685656158",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 236,
+          "like_count": 8,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110060302448709720",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这个账户的所有帖子和回复分析后。请写下以下内容 性别： 实际年龄： 心理年龄： 兴趣及爱好： 性格： 优点： 缺点： 智商： 适合咱的词： 疯狂程度 (1~100)：\n@grok https://t.co/ZBHdW1Trxq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2110559652937425062",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2110059270805057982",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077689103819345920/1ZMEmXLK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1066,
+          "following_count": 1647,
+          "like_count": 17299,
+          "listed_count": 1,
+          "media_count": 67,
+          "tweet_count": 642
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-29T11:33:42.000Z",
+        "description": "泽/小泽 09 isfp-a\n\n沉重的爱/负能碎碎念/人生思考\nwmc（偶尔）\n\n可直fo/但会查成分/聊骚约炮秒屏\n其实我是餐券 想多互fo\n匿名向我发消息：https://t.co/bMedcJas9B",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/x.x18117",
+                "end": 103,
+                "expanded_url": "https://ngl.link/x.x18117",
+                "start": 80,
+                "url": "https://t.co/bMedcJas9B"
+              }
+            ]
+          }
+        },
+        "id": "1928052064728535049",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110436287329255806",
+        "name": "X.X?",
+        "pinned_tweet_id": "2109677923141820764",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1928052064728535049/1791377972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103462885678788608/ryOxCm2F_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 186,
+          "following_count": 187,
+          "like_count": 2657,
+          "listed_count": 0,
+          "media_count": 149,
+          "tweet_count": 1420
+        },
+        "url": "",
+        "username": "crushon0910",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110559668921565233",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9164644,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 7823,
+          "media_count": 4010002,
+          "tweet_count": 141046942
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

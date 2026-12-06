@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2110867798230794319",
+    "created_at": "2026-10-18T09:19:33.000Z",
+    "display_text_range": [
+      12,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T10:19:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111749012802224454"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1910646792339046400",
+          "start": 0,
+          "username": "ArainnekoA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111749012802224454",
+    "in_reply_to_user_id": "1910646792339046400",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110867798230794319",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ArainnekoA 蹲蹲喵"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2110867798230794319",
+        "created_at": "2026-10-18T09:19:33.000Z",
+        "display_text_range": [
+          12,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T10:19:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111749012802224454"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1910646792339046400",
+              "start": 0,
+              "username": "ArainnekoA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111749012802224454",
+        "in_reply_to_user_id": "1910646792339046400",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110867798230794319",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ArainnekoA 蹲蹲喵"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910646792339046400",
+        "conversation_id": "2110867798230794319",
+        "created_at": "2026-10-15T22:57:55.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T23:57:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110867798230794319"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110867798230794319",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1300,
+          "like_count": 71,
+          "quote_count": 1,
+          "reply_count": 48,
+          "retweet_count": 48
+        },
+        "reply_settings": "everyone",
+        "text": "早上好~~进行一个100fo 转抽\n一等奖 魔爪三罐（可折现13r\n二等奖 合味道泡面两桶x2（可折现8r\n三等奖4r x3\n（其实我也不知道抽什么合适,就这样吧）\n点赞，评论，转发就可参加"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2111749012802224454",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2111667222565544157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111712941276049408/rn733IxD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1080,
+          "following_count": 1708,
+          "like_count": 17569,
+          "listed_count": 1,
+          "media_count": 71,
+          "tweet_count": 686
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T10:51:17.000Z",
+        "description": "吃💊吃死算了 欢迎互fo(´∀｀)♡\n精神状态不稳定...正在努力生活\n提问箱：https://t.co/b0hp5Ve5Vy（能回复的问题都会回复",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/arainnekoa",
+                "end": 63,
+                "expanded_url": "https://ngl.link/arainnekoa",
+                "start": 40,
+                "url": "https://t.co/b0hp5Ve5Vy"
+              }
+            ]
+          }
+        },
+        "id": "1910646792339046400",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111744402213441576",
+        "name": "rain",
+        "pinned_tweet_id": "2109405655719367136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910646792339046400/1791915680",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110069479384506368/zqPW2gMy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 165,
+          "following_count": 315,
+          "like_count": 1072,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 1011
+        },
+        "url": "",
+        "username": "ArainnekoA",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

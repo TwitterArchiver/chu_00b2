@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2118986943908438379",
+    "created_at": "2026-11-07T08:53:17.000Z",
+    "display_text_range": [
+      8,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T09:53:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118990156988358900"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2071617496344576000",
+          "start": 0,
+          "username": "Qrentw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118990156988358900",
+    "in_reply_to_user_id": "2071617496344576000",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118986943908438379",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Qrentw 蹲蹲喵，听着很有意思喵，似乎能解决之前dxm没有药效的问题喵"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2118986923868065792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWgnYWDakAA0CBB.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2118986943908438379",
+        "created_at": "2026-11-07T08:53:17.000Z",
+        "display_text_range": [
+          8,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T09:53:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118990156988358900"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2071617496344576000",
+              "start": 0,
+              "username": "Qrentw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118990156988358900",
+        "in_reply_to_user_id": "2071617496344576000",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118986943908438379",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Qrentw 蹲蹲喵，听着很有意思喵，似乎能解决之前dxm没有药效的问题喵"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118986923868065792"
+          ]
+        },
+        "author_id": "2071617496344576000",
+        "conversation_id": "2118986943908438379",
+        "created_at": "2026-11-07T08:40:30.000Z",
+        "display_text_range": [
+          0,
+          166
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T09:40:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118986943908438379"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Oc8WHxRH7D",
+              "end": 190,
+              "expanded_url": "https://x.com/Qrentw/status/2118986943908438379/photo/1",
+              "media_key": "3_2118986923868065792",
+              "start": 167,
+              "url": "https://t.co/Oc8WHxRH7D"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118986943908438379",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118986923868065792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 40,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "如果你一直无论什么都没有药效我建议来试试我的新品“小提琴曲”每粒 500mg 中 150g 普瑞巴林 300mg 右美沙芬以及 50mg 解离物质\n每次欣快和强烈致幻可以持续 9-12h 起效 1h\n本人亲身服用过 15 天 发现有 13 天中吃同一剂量仍然保持巅峰药效，此新加入的解离剂可以减少耐药性\n本帖子依然抽 2 位宝宝品尝 https://t.co/Oc8WHxRH7D"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2118990156988358900",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2111667222565544157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117153574304247808/zZaeqIJl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1109,
+          "following_count": 1818,
+          "like_count": 19036,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 950
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-29T15:32:05.000Z",
+        "description": "我是广州 QQ 18/173/48 \n无性别 前世@Qren863748\n🚪只需一个交换唾液的吻 𓏼ᐪ ᵕ ᐪ𓏼\n找到我🐧1790296197\n（有时候没开加速器来这里找我）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 36,
+                "start": 25,
+                "username": "Qren863748"
+              }
+            ]
+          }
+        },
+        "id": "2071617496344576000",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118987156605780226",
+        "name": "Qren（普瑞原粉出售",
+        "pinned_tweet_id": "2112161849072656450",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071617496344576000/1794041085",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098688827930116096/NCax3i7z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 262,
+          "following_count": 97,
+          "like_count": 208,
+          "listed_count": 1,
+          "media_count": 21,
+          "tweet_count": 156
+        },
+        "url": "",
+        "username": "Qrentw",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

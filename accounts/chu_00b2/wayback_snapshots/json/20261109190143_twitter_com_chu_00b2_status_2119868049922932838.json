@@ -1,0 +1,308 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2119814039450923201",
+    "created_at": "2026-11-09T19:01:43.000Z",
+    "display_text_range": [
+      13,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T20:01:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119868049922932838"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2102942225630113792",
+          "start": 0,
+          "username": "Zzz_error_3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119868049922932838",
+    "in_reply_to_user_id": "2102942225630113792",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119814039450923201",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Zzz_error_3 宝恒！好抽爱抽！老师有品！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119814030865129472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWsXoTua4AAkxuv.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119814030919614464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWsXoT7aQAA0ICQ.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2119814039450923201",
+        "created_at": "2026-11-09T19:01:43.000Z",
+        "display_text_range": [
+          13,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T20:01:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119868049922932838"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2102942225630113792",
+              "start": 0,
+              "username": "Zzz_error_3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119868049922932838",
+        "in_reply_to_user_id": "2102942225630113792",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119814039450923201",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Zzz_error_3 宝恒！好抽爱抽！老师有品！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119814030865129472",
+            "3_2119814030919614464"
+          ]
+        },
+        "author_id": "2102942225630113792",
+        "conversation_id": "2119814039450923201",
+        "created_at": "2026-11-09T15:27:05.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T16:27:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119814039450923201"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AFpKAoyCXH",
+              "end": 56,
+              "expanded_url": "https://x.com/Zzz_error_3/status/2119814039450923201/photo/1",
+              "media_key": "3_2119814030865129472",
+              "start": 33,
+              "url": "https://t.co/AFpKAoyCXH"
+            },
+            {
+              "display_url": "pic.x.com/AFpKAoyCXH",
+              "end": 56,
+              "expanded_url": "https://x.com/Zzz_error_3/status/2119814039450923201/photo/1",
+              "media_key": "3_2119814030919614464",
+              "start": 33,
+              "url": "https://t.co/AFpKAoyCXH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119814039450923201",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119814030865129472"
+          },
+          {
+            "media_key": "3_2119814030919614464"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 172,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "體感14°C 大家要注意保暖喔\n從醫院回家了 抽爆 🚬(´▽｀) https://t.co/AFpKAoyCXH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2119868049922932838",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2111667222565544157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117153574304247808/zZaeqIJl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1114,
+          "following_count": 1828,
+          "like_count": 19178,
+          "listed_count": 0,
+          "media_count": 90,
+          "tweet_count": 968
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-24T02:05:33.000Z",
+        "description": "07｜💊｜雙相II 重鬱 重焦 ADHD OCD｜同類互fo\n睏睏/困困/Zzz｜zh/en｜she/her｜Pan\n\n@Zzz_c202_2 備用帳號",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 71,
+                "start": 60,
+                "username": "Zzz_c202_2"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zzz_error_3",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zzz_error_3",
+                "start": 0,
+                "url": "https://t.co/NxQBzx3XLz"
+              }
+            ]
+          }
+        },
+        "id": "2102942225630113792",
+        "is_identity_verified": false,
+        "location": "台灣台中",
+        "most_recent_tweet_id": "2119822966855028822",
+        "name": "Zzz ERROR",
+        "pinned_tweet_id": "2118660808196739258",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102942225630113792/1790215759",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102942830641684480/SiW_yP1E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 211,
+          "following_count": 170,
+          "like_count": 1336,
+          "listed_count": 0,
+          "media_count": 199,
+          "tweet_count": 644
+        },
+        "url": "https://t.co/NxQBzx3XLz",
+        "username": "Zzz_error_3",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

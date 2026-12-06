@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2118325818372051345",
+    "created_at": "2026-11-05T12:53:26.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T13:53:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118325818372051345"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1846368308767105024",
+          "start": 3,
+          "username": "AmekuraNina"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118325818372051345",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 20
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118321550235783464",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AmekuraNina: 1500fo纪念，今天顺便把之前答应好的千fo抽奖一块抽了吧。\n那么本期将依旧是抽选五位幸运儿\n分别送出：一份一等奖：宜家鲨鲨(大)，两份二等奖：一盒国补，两份三等奖：蓝粉白编织手绳一个\n\n以上奖品均可兑换为等值微信红包兑现… https://…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4027,
+        "media_key": "3_2118321487031799808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWXKK0qbkAARsKz.jpg",
+        "width": 1843
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2118325818372051345",
+        "created_at": "2026-11-05T12:53:26.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T13:53:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118325818372051345"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1846368308767105024",
+              "start": 3,
+              "username": "AmekuraNina"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118325818372051345",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118321550235783464",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AmekuraNina: 1500fo纪念，今天顺便把之前答应好的千fo抽奖一块抽了吧。\n那么本期将依旧是抽选五位幸运儿\n分别送出：一份一等奖：宜家鲨鲨(大)，两份二等奖：一盒国补，两份三等奖：蓝粉白编织手绳一个\n\n以上奖品均可兑换为等值微信红包兑现… https://…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118321487031799808"
+          ]
+        },
+        "author_id": "1846368308767105024",
+        "conversation_id": "2118321550235783464",
+        "created_at": "2026-11-05T12:36:28.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T13:31:21.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118320261657428265",
+          "2118321550235783464"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RW2poKcli0",
+              "end": 136,
+              "expanded_url": "https://x.com/AmekuraNina/status/2118321550235783464/photo/1",
+              "media_key": "3_2118321487031799808",
+              "start": 113,
+              "url": "https://t.co/RW2poKcli0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118321550235783464",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118321487031799808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "1500fo纪念，今天顺便把之前答应好的千fo抽奖一块抽了吧。\n那么本期将依旧是抽选五位幸运儿\n分别送出：一份一等奖：宜家鲨鲨(大)，两份二等奖：一盒国补，两份三等奖：蓝粉白编织手绳一个\n\n以上奖品均可兑换为等值微信红包兑现\n活动时间为发帖日期(11月5日)至11月10日0点为止，总共5天哦，希望大家踊跃参加！\n\n参与条件依旧是关注仁奈的账号，点赞并转帖这个帖子\n开奖方式是随机数生成器抽取哦，保证公平，谢谢大家"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 398,
+          "like_count": 30,
+          "quote_count": 0,
+          "reply_count": 12,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "1500fo纪念，今天顺便把之前答应好的千fo抽奖一块抽了吧。\n那么本期将依旧是抽选五位幸运儿\n分别送出：一份一等奖：宜家鲨鲨(大)，两份二等奖：一盒国补，两份三等奖：蓝粉白编织手绳一个\n\n以上奖品均可兑换为等值微信红包兑现 https://t.co/RW2poKcli0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2118325818372051345",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2111667222565544157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117153574304247808/zZaeqIJl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1111,
+          "following_count": 1816,
+          "like_count": 18990,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 941
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-16T01:51:52.000Z",
+        "description": "一具错误的躯壳，和一个被困其中的残缺灵魂\n活在每片褪色的记忆里，却在最美好的年华逝去\n正因心怀对死亡的向往，才更能抱起决心努力活下去\n\n出厂:2010/04/07  hrt:2026/08/29  180/54\n梦想是交到好多朋友，也憧憬着能被温柔以待\n渴望大家来找我聊天，仁奈爱着世间每一个人\n但是不友善我还是会屏蔽的",
+        "id": "1846368308767105024",
+        "is_identity_verified": false,
+        "location": "中国济南",
+        "most_recent_tweet_id": "2118322814172467464",
+        "name": "仁奈nina🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2110207417216798949",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1846368308767105024/1792327150",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115343102257045504/pElQV67v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1526,
+          "following_count": 883,
+          "like_count": 3933,
+          "listed_count": 3,
+          "media_count": 115,
+          "tweet_count": 889
+        },
+        "url": "",
+        "username": "AmekuraNina",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

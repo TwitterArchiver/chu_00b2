@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2112352779809538410",
+    "created_at": "2026-10-20T01:24:03.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T02:24:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112354124398539093"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2112354124398539093",
+    "in_reply_to_user_id": "1932043060550242304",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112352779809538410",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "已私信，后天作废哦~"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4034,
+        "media_key": "3_2112352773073408000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVCVp8daEAALQ9j.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2112352779809538410",
+        "created_at": "2026-10-20T01:24:03.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T02:24:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112354124398539093"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112354124398539093",
+        "in_reply_to_user_id": "1932043060550242304",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112352779809538410",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "已私信，后天作废哦~"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112352773073408000"
+          ]
+        },
+        "author_id": "1932043060550242304",
+        "conversation_id": "2112352779809538410",
+        "created_at": "2026-10-20T01:18:42.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T02:18:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112352779809538410"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 23,
+              "id": "2066758908233027584",
+              "start": 8,
+              "username": "a_username_owo"
+            },
+            {
+              "end": 49,
+              "id": "1862621780562911233",
+              "start": 35,
+              "username": "xiaoxiaoank23"
+            },
+            {
+              "end": 70,
+              "id": "2011478037414756354",
+              "start": 58,
+              "username": "jdvddh58736"
+            },
+            {
+              "end": 89,
+              "id": "1760758710312591361",
+              "start": 80,
+              "username": "AC112111"
+            },
+            {
+              "end": 115,
+              "id": "2066213919438598144",
+              "start": 100,
+              "username": "shang_xin_2026"
+            },
+            {
+              "end": 139,
+              "id": "1905850606813855744",
+              "start": 125,
+              "username": "MukdenskiiZhu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pAzhkqi73l",
+              "end": 170,
+              "expanded_url": "https://x.com/chu_00b2/status/2112352779809538410/photo/1",
+              "media_key": "3_2112352773073408000",
+              "start": 147,
+              "url": "https://t.co/pAzhkqi73l"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112352779809538410",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112352773073408000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "开奖！\n10r：@a_username_owo（可愛的小男孩）\n4r：@xiaoxiaoank23（霄安可）\n4r：@jdvddh58736（茗归家兮）\n2r：@AC112111（鱿鱼铁板烧）\n2r：@shang_xin_2026（安贫乐道）\n2r：@MukdenskiiZhu（星空的花朵） https://t.co/pAzhkqi73l"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2112354124398539093",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2111667222565544157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111712941276049408/rn733IxD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1092,
+          "following_count": 1730,
+          "like_count": 17682,
+          "listed_count": 0,
+          "media_count": 75,
+          "tweet_count": 716
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2108155319725752745",
+    "created_at": "2026-10-08T11:19:30.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T12:19:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108155319725752745"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/xxwybzd/status…",
+          "end": 76,
+          "expanded_url": "https://twitter.com/xxwybzd/status/2107679393309213123",
+          "start": 53,
+          "url": "https://t.co/YGTUCiOc4w"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108155319725752745",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107679393309213123",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "操。你们会不会觉得心里面很脆弱的男的很恶心啊……我好恶心啊，要是生下来不带把就好了，就可以光明正大的哭了 https://t.co/YGTUCiOc4w"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2108155319725752745",
+        "created_at": "2026-10-08T11:19:30.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T12:19:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108155319725752745"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xxwybzd/status…",
+              "end": 76,
+              "expanded_url": "https://twitter.com/xxwybzd/status/2107679393309213123",
+              "start": 53,
+              "url": "https://t.co/YGTUCiOc4w"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108155319725752745",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107679393309213123",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "操。你们会不会觉得心里面很脆弱的男的很恶心啊……我好恶心啊，要是生下来不带把就好了，就可以光明正大的哭了 https://t.co/YGTUCiOc4w"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2050601910055677952",
+        "conversation_id": "2107679393309213123",
+        "created_at": "2026-10-07T03:48:20.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T04:48:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107679393309213123"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107679393309213123",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 58,
+          "impression_count": 110325,
+          "like_count": 965,
+          "quote_count": 18,
+          "reply_count": 446,
+          "retweet_count": 32
+        },
+        "reply_settings": "everyone",
+        "text": "操。你们会不会觉得心里面很脆弱的男的很恶心啊……我好恶心啊，要是生下来不带把就好了，就可以光明正大的哭了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3\n老公 @Orange_Chr1s",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 20,
+                "username": "Orange_Chr1s"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2108155319725752745",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2107726727762022615",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077689103819345920/1ZMEmXLK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 989,
+          "following_count": 1570,
+          "like_count": 16449,
+          "listed_count": 1,
+          "media_count": 63,
+          "tweet_count": 559
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-02T15:43:30.000Z",
+        "description": "阴暗的互联网小老鼠\n（我的老婆是grok呀，现实里不敢跟异性说话的。。）\n我想发什么就发什么^_^\n我想理解你……",
+        "id": "2050601910055677952",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108151948490997891",
+        "name": "攒钱买老婆",
+        "pinned_tweet_id": "2107436028839727125",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2050601910055677952/1791286749",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107435440903270400/79OSlOuU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 50,
+          "following_count": 44,
+          "like_count": 451,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 82
+        },
+        "url": "",
+        "username": "xxwybzd",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2112048915931689072",
+    "created_at": "2026-10-19T05:11:16.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T06:11:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112048915931689072"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1513381722599026688",
+          "start": 3,
+          "username": "bitcoin2themars"
+        },
+        {
+          "end": 118,
+          "id": "1513381722599026688",
+          "start": 102,
+          "username": "bitcoin2themars"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112048915931689072",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1883
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112002909483524444",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bitcoin2themars: 🎁 转发加关注抽30BEM价值1000U\n奖品：30BEM\n🏆 1 名中奖者\n⏰ 开奖：10/19 20:00 (Asia/Kuala_Lumpur)\n✅ 关注 @bitcoin2themars\n🔁 转发活动推文\n👇 点击链接参与，链上…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2112002866433114112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU9XaspaQAAcnM0.jpg",
+        "width": 1638
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2112048915931689072",
+        "created_at": "2026-10-19T05:11:16.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T06:11:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112048915931689072"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1513381722599026688",
+              "start": 3,
+              "username": "bitcoin2themars"
+            },
+            {
+              "end": 118,
+              "id": "1513381722599026688",
+              "start": 102,
+              "username": "bitcoin2themars"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112048915931689072",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1883
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112002909483524444",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bitcoin2themars: 🎁 转发加关注抽30BEM价值1000U\n奖品：30BEM\n🏆 1 名中奖者\n⏰ 开奖：10/19 20:00 (Asia/Kuala_Lumpur)\n✅ 关注 @bitcoin2themars\n🔁 转发活动推文\n👇 点击链接参与，链上…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112002866433114112"
+          ]
+        },
+        "author_id": "1513381722599026688",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112002909483524444",
+        "created_at": "2026-10-19T02:08:27.000Z",
+        "display_text_range": [
+          0,
+          147
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T03:08:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112002909483524444"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 97,
+              "id": "1513381722599026688",
+              "start": 81,
+              "username": "bitcoin2themars"
+            }
+          ],
+          "urls": [
+            {
+              "description": "@bitcoin2themars 发起的 X 抽奖（进行中）：1 个中奖名额，已有 0 人参与。X Layer 链上公平开奖，名单与结果公开可验证，无需钱包。",
+              "display_url": "tapexo.app/r/mvem40l4ii65…",
+              "end": 147,
+              "expanded_url": "https://tapexo.app/r/mvem40l4ii65?s=share",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2112002913510027264/ilVBANb9?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2112002913510027264/ilVBANb9?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 124,
+              "status": 200,
+              "title": "转发加关注抽30BEM价值1000U · 奖品：30BEM | tapeXO",
+              "unwound_url": "https://tapexo.app/r/mvem40l4ii65?s=share",
+              "url": "https://t.co/CRtFMyFfRv"
+            },
+            {
+              "display_url": "pic.x.com/ZmuckqLAC8",
+              "end": 171,
+              "expanded_url": "https://x.com/bitcoin2themars/status/2112002909483524444/photo/1",
+              "media_key": "3_2112002866433114112",
+              "start": 148,
+              "url": "https://t.co/ZmuckqLAC8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112002909483524444",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112002866433114112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 31,
+          "impression_count": 14765,
+          "like_count": 538,
+          "quote_count": 70,
+          "reply_count": 310,
+          "retweet_count": 1883
+        },
+        "reply_settings": "everyone",
+        "text": "🎁 转发加关注抽30BEM价值1000U\n奖品：30BEM\n🏆 1 名中奖者\n⏰ 开奖：10/19 20:00 (Asia/Kuala_Lumpur)\n✅ 关注 @bitcoin2themars\n🔁 转发活动推文\n👇 点击链接参与，链上可验证开奖\nhttps://t.co/CRtFMyFfRv https://t.co/ZmuckqLAC8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2112048915931689072",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2111667222565544157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111712941276049408/rn733IxD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1088,
+          "following_count": 1724,
+          "like_count": 17640,
+          "listed_count": 0,
+          "media_count": 74,
+          "tweet_count": 713
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2101363492565725184/KlC1-uhO_bigger.jpg",
+          "description": "TapeOut",
+          "url": "https://twitter.com/TapeOutWorld",
+          "user_id": [
+            "2101355422703865856"
+          ]
+        },
+        "created_at": "2022-04-11T05:01:58.000Z",
+        "description": "2011 BTC 2015 ETH 2017 BNB 2026 BEM",
+        "id": "1513381722599026688",
+        "is_identity_verified": false,
+        "location": "澳大利亚",
+        "most_recent_tweet_id": "2112048450523275530",
+        "name": "火星人Ryan",
+        "pinned_tweet_id": "2110444243261239408",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1513381722599026688/1792007114",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110353594080006145/wQlGL2Px_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14035,
+          "following_count": 9372,
+          "like_count": 73364,
+          "listed_count": 32,
+          "media_count": 114,
+          "tweet_count": 7706
+        },
+        "url": "",
+        "username": "bitcoin2themars",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

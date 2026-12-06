@@ -1,0 +1,339 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2107426167540285808",
+    "created_at": "2026-10-06T13:38:00.000Z",
+    "display_text_range": [
+      26,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T14:38:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107465399147352070"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1680146462213292033",
+          "start": 0,
+          "username": "doumaiNPS"
+        },
+        {
+          "end": 25,
+          "id": "1556683250554511361",
+          "start": 11,
+          "username": "QianShanDuXue"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107465399147352070",
+    "in_reply_to_user_id": "1680146462213292033",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107426167540285808",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@doumaiNPS @QianShanDuXue 喔？！！really？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2107426167540285808",
+        "created_at": "2026-10-06T13:38:00.000Z",
+        "display_text_range": [
+          26,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T14:38:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107465399147352070"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1680146462213292033",
+              "start": 0,
+              "username": "doumaiNPS"
+            },
+            {
+              "end": 25,
+              "id": "1556683250554511361",
+              "start": 11,
+              "username": "QianShanDuXue"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107465399147352070",
+        "in_reply_to_user_id": "1680146462213292033",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107426167540285808",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@doumaiNPS @QianShanDuXue 喔？！！really？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1680146462213292033",
+        "conversation_id": "2107426167540285808",
+        "created_at": "2026-10-06T11:02:07.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T12:02:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107426167540285808"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1556683250554511361",
+              "start": 4,
+              "username": "QianShanDuXue"
+            },
+            {
+              "end": 28,
+              "id": "1932043060550242304",
+              "start": 19,
+              "username": "chu_00b2"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/doumainps/stat…",
+              "end": 85,
+              "expanded_url": "https://twitter.com/doumainps/status/2106794237945856213",
+              "start": 62,
+              "url": "https://t.co/RIZNyzzquh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107426167540285808",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 251,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106794237945856213",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "中奖名单@QianShanDuXue @chu_00b2 \n大家记得留意一下兜兜 一会还会发一条新的抽奖 置顶那条明天开哦 https://t.co/RIZNyzzquh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3\n老公 @Orange_Chr1s",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 20,
+                "username": "Orange_Chr1s"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2107465399147352070",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2106429074323431553",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077689103819345920/1ZMEmXLK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 984,
+          "following_count": 1558,
+          "like_count": 16158,
+          "listed_count": 1,
+          "media_count": 59,
+          "tweet_count": 538
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-15T09:25:21.000Z",
+        "description": "兜麦实验室官方账号\n创始人@zifensix @painun1is\n本号不回私信 有事请联系两位创始人\n暂时停业",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 13,
+                "username": "zifensix"
+              },
+              {
+                "end": 33,
+                "start": 23,
+                "username": "painun1is"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/doumaiRC",
+                "end": 23,
+                "expanded_url": "https://t.me/doumaiRC",
+                "start": 0,
+                "url": "https://t.co/Ot2Mmw7M8G"
+              }
+            ]
+          }
+        },
+        "id": "1680146462213292033",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107450348642431064",
+        "name": "兜麦总部",
+        "pinned_tweet_id": "2106459246607184044",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1680146462213292033/1791140014",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106456360053592064/Yf1ui_yY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 313,
+          "following_count": 5,
+          "like_count": 41,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 34
+        },
+        "url": "https://t.co/Ot2Mmw7M8G",
+        "username": "doumaiNPS",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-08T16:46:34.000Z",
+        "description": "les wlw\noder\n无法提供任何咨询 做任何事全凭感觉\n互fo请私信 欢迎女生聊天",
+        "id": "1556683250554511361",
+        "is_identity_verified": false,
+        "location": "世界中心",
+        "most_recent_tweet_id": "2107425767093375003",
+        "name": "千山独雪",
+        "pinned_tweet_id": "2096503460099428748",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1556683250554511361/1779132965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056446700017917953/hP8w0zyX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25,
+          "following_count": 38,
+          "like_count": 12,
+          "listed_count": 0,
+          "media_count": 67,
+          "tweet_count": 165
+        },
+        "url": "",
+        "username": "QianShanDuXue",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

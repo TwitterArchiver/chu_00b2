@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2111728981636698199",
+    "created_at": "2026-10-18T10:25:00.000Z",
+    "display_text_range": [
+      11,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T11:25:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111765483527577987"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2078716467781013504",
+          "start": 0,
+          "username": "slearthly"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111765483527577987",
+    "in_reply_to_user_id": "2078716467781013504",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111728981636698199",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@slearthly 蹲蹲喵"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 210,
+        "media_key": "3_2111728882638610432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU5eOvebYAAaCBB.jpg",
+        "width": 634
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2111728981636698199",
+        "created_at": "2026-10-18T10:25:00.000Z",
+        "display_text_range": [
+          11,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T11:25:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111765483527577987"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2078716467781013504",
+              "start": 0,
+              "username": "slearthly"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111765483527577987",
+        "in_reply_to_user_id": "2078716467781013504",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111728981636698199",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@slearthly 蹲蹲喵"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111728882638610432"
+          ]
+        },
+        "author_id": "2078716467781013504",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2111728981636698199",
+        "created_at": "2026-10-18T07:59:57.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T08:58:37.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111728643244462265",
+          "2111728898224660486",
+          "2111728981636698199"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BCjNGdzqaQ",
+              "end": 110,
+              "expanded_url": "https://x.com/slearthly/status/2111728981636698199/photo/1",
+              "media_key": "3_2111728882638610432",
+              "start": 87,
+              "url": "https://t.co/BCjNGdzqaQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111728981636698199",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111728882638610432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 200,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "先提前搞一个400fo抽奖，啊这样虽然我没有很多钱也没发发药物送你们\n两个28米米\n两个挂件（大概跟药物有关的吧\n转发关注参加\n等我下周末回来了人多了就开\n祝大家天天开心🫶 https://t.co/BCjNGdzqaQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2111765483527577987",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2111667222565544157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111712941276049408/rn733IxD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1082,
+          "following_count": 1715,
+          "like_count": 17579,
+          "listed_count": 1,
+          "media_count": 71,
+          "tweet_count": 695
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-19T05:54:53.000Z",
+        "description": "喜歡睡覺，放假能在房間裡睡一天\n隨時在扣除生命值/努力活成大家喜歡的模樣\n情商為0 如果我說話惹怒你我會軟軟地道歉\n線下查無此人／INFP／🏳️‍⚧️🩸🔪💊",
+        "id": "2078716467781013504",
+        "is_identity_verified": false,
+        "location": "E2星环座 Lycoris radiata",
+        "most_recent_tweet_id": "2111752444384604292",
+        "name": "_寒吟子 ❄️",
+        "pinned_tweet_id": "2106462647084573033",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2078716467781013504/1792176667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111168029916872704/XhuHd9jU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 399,
+          "following_count": 368,
+          "like_count": 1842,
+          "listed_count": 0,
+          "media_count": 65,
+          "tweet_count": 1257
+        },
+        "url": "",
+        "username": "slearthly",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

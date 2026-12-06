@@ -1,0 +1,190 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110646602004369408"
+      ]
+    },
+    "author_id": "1932043060550242304",
+    "conversation_id": "2110646608358732130",
+    "created_at": "2026-10-15T08:19:00.000Z",
+    "display_text_range": [
+      0,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T09:19:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110646608358732130"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/TNKHGrfS2Y",
+          "end": 46,
+          "expanded_url": "https://x.com/chu_00b2/status/2110646608358732130/photo/1",
+          "media_key": "3_2110646602004369408",
+          "start": 23,
+          "url": "https://t.co/TNKHGrfS2Y"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110646608358732130",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2110646602004369408"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "其实我觉得病娇和bpd有很大一部分是重合的说 https://t.co/TNKHGrfS2Y"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2110646602004369408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUqF5t7bEAAcLw3.jpg",
+        "width": 1216
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110646602004369408"
+          ]
+        },
+        "author_id": "1932043060550242304",
+        "conversation_id": "2110646608358732130",
+        "created_at": "2026-10-15T08:19:00.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T09:19:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110646608358732130"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TNKHGrfS2Y",
+              "end": 46,
+              "expanded_url": "https://x.com/chu_00b2/status/2110646608358732130/photo/1",
+              "media_key": "3_2110646602004369408",
+              "start": 23,
+              "url": "https://t.co/TNKHGrfS2Y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110646608358732130",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110646602004369408"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "其实我觉得病娇和bpd有很大一部分是重合的说 https://t.co/TNKHGrfS2Y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2110646608358732130",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2110059270805057982",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077689103819345920/1ZMEmXLK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1072,
+          "following_count": 1650,
+          "like_count": 17346,
+          "listed_count": 1,
+          "media_count": 68,
+          "tweet_count": 651
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

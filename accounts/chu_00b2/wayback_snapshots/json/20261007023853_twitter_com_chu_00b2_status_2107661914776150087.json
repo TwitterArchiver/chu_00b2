@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2107507771403079895",
+    "created_at": "2026-10-07T02:38:53.000Z",
+    "display_text_range": [
+      17,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T03:38:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107661914776150087"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1903126320697184257",
+          "start": 0,
+          "username": "oklouoklouoklou"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107661914776150087",
+    "in_reply_to_user_id": "1903126320697184257",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107507771403079895",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@oklouoklouoklou 蹲蹲喵"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2107507751878639616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT9fImAbwAAcklJ.jpg",
+        "width": 944
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2107507771403079895",
+        "created_at": "2026-10-07T02:38:53.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T03:38:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107661914776150087"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1903126320697184257",
+              "start": 0,
+              "username": "oklouoklouoklou"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107661914776150087",
+        "in_reply_to_user_id": "1903126320697184257",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107507771403079895",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@oklouoklouoklou 蹲蹲喵"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107507751878639616"
+          ]
+        },
+        "author_id": "1903126320697184257",
+        "conversation_id": "2107507771403079895",
+        "created_at": "2026-10-06T16:26:22.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T17:26:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107507771403079895"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PmfbcbQ0dD",
+              "end": 73,
+              "expanded_url": "https://x.com/oklouoklouoklou/status/2107507771403079895/photo/1",
+              "media_key": "3_2107507751878639616",
+              "start": 50,
+              "url": "https://t.co/PmfbcbQ0dD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107507771403079895",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107507751878639616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 706,
+          "like_count": 26,
+          "quote_count": 0,
+          "reply_count": 25,
+          "retweet_count": 33
+        },
+        "reply_settings": "everyone",
+        "text": "我是马锐 来抽个奖 pr原粉20g×1\n关注我转发此帖即可参与\n10.15grok开奖 人太少作废 https://t.co/PmfbcbQ0dD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3\n老公 @Orange_Chr1s",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 20,
+                "username": "Orange_Chr1s"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2107661914776150087",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2106429074323431553",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077689103819345920/1ZMEmXLK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 986,
+          "following_count": 1562,
+          "like_count": 16238,
+          "listed_count": 1,
+          "media_count": 63,
+          "tweet_count": 547
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T16:47:36.000Z",
+        "description": "",
+        "id": "1903126320697184257",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107654648324919425",
+        "name": "(;´༎ຶٹ༎ຶ`)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903126320697184257/1791303336",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107503934529232896/4CQN9oIq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 152,
+          "following_count": 180,
+          "like_count": 12650,
+          "listed_count": 0,
+          "media_count": 806,
+          "tweet_count": 7360
+        },
+        "url": "",
+        "username": "oklouoklouoklou",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

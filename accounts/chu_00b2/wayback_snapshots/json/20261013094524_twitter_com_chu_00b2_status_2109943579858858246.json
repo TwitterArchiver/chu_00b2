@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1412579054855671809",
+          "name": "Google Innovation"
+        }
+      }
+    ],
+    "conversation_id": "2109618038228046001",
+    "created_at": "2026-10-13T09:45:24.000Z",
+    "display_text_range": [
+      13,
+      269
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T10:45:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109943579858858246"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "38154618",
+          "start": 0,
+          "username": "LYLRathalos"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109943579858858246",
+    "in_reply_to_user_id": "38154618",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109618038228046001",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LYLRathalos Well, although there is some LGBT friendly Chinese and LGBT Chinese, there's still too much idiots and a dictator, we're still trying to change this situation, though we can only change the next generation I think, the old ones are toooooooo hard to change"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2160,
+        "media_key": "3_2109617994913423362",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUbeY56WIAIbTZ4.jpg",
+        "width": 1975
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1412579054855671809",
+              "name": "Google Innovation"
+            }
+          }
+        ],
+        "conversation_id": "2109618038228046001",
+        "created_at": "2026-10-13T09:45:24.000Z",
+        "display_text_range": [
+          13,
+          269
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T10:45:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109943579858858246"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "38154618",
+              "start": 0,
+              "username": "LYLRathalos"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109943579858858246",
+        "in_reply_to_user_id": "38154618",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109618038228046001",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LYLRathalos Well, although there is some LGBT friendly Chinese and LGBT Chinese, there's still too much idiots and a dictator, we're still trying to change this situation, though we can only change the next generation I think, the old ones are toooooooo hard to change"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109617994913423362"
+          ]
+        },
+        "author_id": "38154618",
+        "conversation_id": "2109618038228046001",
+        "created_at": "2026-10-12T12:11:49.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T13:11:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109618038228046001"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lefl3yiXMk",
+              "end": 67,
+              "expanded_url": "https://x.com/LYLRathalos/status/2109618038228046001/photo/1",
+              "media_key": "3_2109617994913423362",
+              "start": 44,
+              "url": "https://t.co/lefl3yiXMk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109618038228046001",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2109617994913423362"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 93,
+          "impression_count": 46871,
+          "like_count": 893,
+          "quote_count": 10,
+          "reply_count": 60,
+          "retweet_count": 44
+        },
+        "reply_settings": "everyone",
+        "text": "The Chinese say they are not homophobic\nMe: https://t.co/lefl3yiXMk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "description": "只是一个疑似双相的蕾蕾而已捏:3\n老公 @Orange_Chr1s",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 20,
+                "username": "Orange_Chr1s"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2109943579858858246",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2107726727762022615",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077689103819345920/1ZMEmXLK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 998,
+          "following_count": 1614,
+          "like_count": 17109,
+          "listed_count": 1,
+          "media_count": 66,
+          "tweet_count": 620
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-05-06T10:51:28.000Z",
+        "description": "🏳️‍🌈🇸🇱atheist无神论少民+性少数\nFollow me to learn more about the truth of LGBT in China",
+        "id": "38154618",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109931967177232761",
+        "name": "リオレウス",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/38154618/1790802465",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092416195614179328/CBoMAE43_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33540,
+          "following_count": 29827,
+          "like_count": 204,
+          "listed_count": 66,
+          "media_count": 94,
+          "tweet_count": 317
+        },
+        "url": "",
+        "username": "LYLRathalos",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

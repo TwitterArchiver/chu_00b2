@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2118301030161186943",
+    "created_at": "2026-11-05T11:14:56.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T12:14:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118301030161186943"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1882829467716063233",
+          "start": 3,
+          "username": "Madoksayuri"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118301030161186943",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118126649128759764",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Madoksayuri: 200fo了感谢！谢谢你们和我玩😋这条抽2个52r请你吃东西\n评论你今天吃的什么即可参与！但是要关注我哟(ò_óˇ)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2118301030161186943",
+        "created_at": "2026-11-05T11:14:56.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T12:14:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118301030161186943"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1882829467716063233",
+              "start": 3,
+              "username": "Madoksayuri"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118301030161186943",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118126649128759764",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Madoksayuri: 200fo了感谢！谢谢你们和我玩😋这条抽2个52r请你吃东西\n评论你今天吃的什么即可参与！但是要关注我哟(ò_óˇ)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1882829467716063233",
+        "conversation_id": "2118126649128759764",
+        "created_at": "2026-11-04T23:42:00.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T00:42:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118126649128759764"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118126649128759764",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 6371,
+          "like_count": 117,
+          "quote_count": 0,
+          "reply_count": 132,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "200fo了感谢！谢谢你们和我玩😋这条抽2个52r请你吃东西\n评论你今天吃的什么即可参与！但是要关注我哟(ò_óˇ)"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2118301030161186943",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2111667222565544157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117153574304247808/zZaeqIJl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1110,
+          "following_count": 1814,
+          "like_count": 18949,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 934
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-24T16:35:15.000Z",
+        "description": "不尊重人的别来｜可以叫我馒头卡٩(๑❛ᴗ❛๑)۶",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/madoksayuri",
+                "end": 23,
+                "expanded_url": "https://ngl.link/madoksayuri",
+                "start": 0,
+                "url": "https://t.co/09pJhPts1t"
+              }
+            ]
+          }
+        },
+        "id": "1882829467716063233",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118206067293532477",
+        "name": "Madoka63",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1882829467716063233/1784810580",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1883793602192842753/ef328uY7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 365,
+          "following_count": 137,
+          "like_count": 903,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 453
+        },
+        "url": "https://t.co/09pJhPts1t",
+        "username": "Madoksayuri",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

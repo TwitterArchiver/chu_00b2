@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2106757164853604538",
+    "created_at": "2026-10-05T19:16:19.000Z",
+    "display_text_range": [
+      10,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T20:16:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107188150758252669"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2026283442259017729",
+          "start": 0,
+          "username": "bigjusir"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107188150758252669",
+    "in_reply_to_user_id": "2026283442259017729",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106757164853604538",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bigjusir 还有亚盐替代物的教程的喔"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1036,
+        "media_key": "3_2106757156498444288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTy0eMUaEAAryvT.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2106757164853604538",
+        "created_at": "2026-10-05T19:16:19.000Z",
+        "display_text_range": [
+          10,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T20:16:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107188150758252669"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2026283442259017729",
+              "start": 0,
+              "username": "bigjusir"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107188150758252669",
+        "in_reply_to_user_id": "2026283442259017729",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106757164853604538",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bigjusir 还有亚盐替代物的教程的喔"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106757156498444288"
+          ]
+        },
+        "author_id": "2026283442259017729",
+        "conversation_id": "2106757164853604538",
+        "created_at": "2026-10-04T14:43:44.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T15:43:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106757164853604538"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dCqWlPWCar",
+              "end": 156,
+              "expanded_url": "https://x.com/bigjusir/status/2106757164853604538/photo/1",
+              "media_key": "3_2106757156498444288",
+              "start": 133,
+              "url": "https://t.co/dCqWlPWCar"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106757164853604538",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106757156498444288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "《恋与深空》诱导玩家自制并且饮用毒酒！\n\n官方在一场豪门晚宴主题活动里，为了营造沉浸感，出了几款男主专属特调的毒饮料，把有毒的配料表和制作步骤写得清清楚楚，明明白白。\n为了让活动参与度更高，官方甚至用钻石和体力作为奖励，鼓励动手能力强的女玩家在现实中复刻这些饮品。\n\n不是两款，而是五款都有毒，曼陀罗，嘉兰百合，海棠，星辰花，法国香水茉莉金钩吻都有毒，甚至这些东西可以在网上轻易买到\n\n面对这种“五毒俱全”的《恋与深空》，如果国家再不出手管制，被自己媚女的宣传机器所误导\n\n《恋与深空》很有可能成为下一款《蓝鲸游戏》"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 197,
+          "impression_count": 226586,
+          "like_count": 1118,
+          "quote_count": 25,
+          "reply_count": 135,
+          "retweet_count": 42
+        },
+        "reply_settings": "everyone",
+        "text": "《恋与深空》诱导玩家自制并且饮用毒酒！\n\n官方在一场豪门晚宴主题活动里，为了营造沉浸感，出了几款男主专属特调的毒饮料，把有毒的配料表和制作步骤写得清清楚楚，明明白白。\n为了让活动参与度更高，官方甚至用钻石和体力作为奖励，鼓励动手能力强的女玩家在现实中复刻这些饮品。 https://t.co/dCqWlPWCar"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3\n老公 @Orange_Chr1s",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 20,
+                "username": "Orange_Chr1s"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2107188150758252669",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2106429074323431553",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077689103819345920/1ZMEmXLK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 980,
+          "following_count": 1552,
+          "like_count": 16120,
+          "listed_count": 1,
+          "media_count": 59,
+          "tweet_count": 531
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T13:10:10.000Z",
+        "description": "内容创作者，二次元爱好者，时政评论",
+        "id": "2026283442259017729",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2107124751454122189",
+        "name": "jusir",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026283442259017729/1783157974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026287531831259136/bziZOz9V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7596,
+          "following_count": 4496,
+          "like_count": 10874,
+          "listed_count": 22,
+          "media_count": 1537,
+          "tweet_count": 5819
+        },
+        "url": "",
+        "username": "bigjusir",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

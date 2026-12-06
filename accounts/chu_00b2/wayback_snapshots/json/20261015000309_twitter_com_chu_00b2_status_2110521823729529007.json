@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2110521823729529007",
+    "created_at": "2026-10-15T00:03:09.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T01:03:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110521823729529007"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1928052064728535049",
+          "start": 3,
+          "username": "crushon0910"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110521823729529007",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110399590889652448",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @crushon0910: 我200fo要发点抠门的粉福\n参加：转评赞此条\n200fo开抽，自此7天后开奖\n20名额\n1.如果没有英文名，免费设计英文名+艺术签\n2.手写cn+英文名+可定制祝福\n3.根据cn和主页内容随机产出诗歌或小随笔。（这个真的看灵感看缘分的）\n视情…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2110521823729529007",
+        "created_at": "2026-10-15T00:03:09.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T01:03:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110521823729529007"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1928052064728535049",
+              "start": 3,
+              "username": "crushon0910"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110521823729529007",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110399590889652448",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @crushon0910: 我200fo要发点抠门的粉福\n参加：转评赞此条\n200fo开抽，自此7天后开奖\n20名额\n1.如果没有英文名，免费设计英文名+艺术签\n2.手写cn+英文名+可定制祝福\n3.根据cn和主页内容随机产出诗歌或小随笔。（这个真的看灵感看缘分的）\n视情…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1928052064728535049",
+        "conversation_id": "2110399590889652448",
+        "created_at": "2026-10-14T15:57:26.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T16:54:08.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110398762485215571",
+          "2110399056623411212",
+          "2110399590889652448"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110399590889652448",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我200fo要发点抠门的粉福\n参加：转评赞此条\n200fo开抽，自此7天后开奖\n20名额\n1.如果没有英文名，免费设计英文名+艺术签\n2.手写cn+英文名+可定制祝福\n3.根据cn和主页内容随机产出诗歌或小随笔。（这个真的看灵感看缘分的）\n视情况吧抽到由我3选n\n（每个项目都会录制视频+拍摄照片）！\n如果不想要以上所有项目。。请跟我沟通想要的手写内容。\n实在不行就只能折现了\n考虑到我的经济情况。\n2r。（我很抱歉）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 486,
+          "like_count": 17,
+          "quote_count": 1,
+          "reply_count": 10,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "我200fo要发点抠门的粉福\n参加：转评赞此条\n200fo开抽，自此7天后开奖\n20名额\n1.如果没有英文名，免费设计英文名+艺术签\n2.手写cn+英文名+可定制祝福\n3.根据cn和主页内容随机产出诗歌或小随笔。（这个真的看灵感看缘分的）\n视情况吧抽到由我3选n\n（每个项目都会录制视频+拍摄照片）！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2110521823729529007",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2110059270805057982",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077689103819345920/1ZMEmXLK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1061,
+          "following_count": 1645,
+          "like_count": 17265,
+          "listed_count": 1,
+          "media_count": 67,
+          "tweet_count": 640
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-29T11:33:42.000Z",
+        "description": "泽/小泽 09 isfp-a\n\n沉重的爱/负能碎碎念/人生思考\nwmc（偶尔）\n\n可直fo/但会查成分/聊骚约炮秒屏\n其实我是餐券 想多互fo\n匿名向我发消息：https://t.co/bMedcJas9B",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/x.x18117",
+                "end": 103,
+                "expanded_url": "https://ngl.link/x.x18117",
+                "start": 80,
+                "url": "https://t.co/bMedcJas9B"
+              }
+            ]
+          }
+        },
+        "id": "1928052064728535049",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110436287329255806",
+        "name": "X.X?",
+        "pinned_tweet_id": "2109677923141820764",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1928052064728535049/1791377972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103462885678788608/ryOxCm2F_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 185,
+          "following_count": 187,
+          "like_count": 2657,
+          "listed_count": 0,
+          "media_count": 149,
+          "tweet_count": 1420
+        },
+        "url": "",
+        "username": "crushon0910",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

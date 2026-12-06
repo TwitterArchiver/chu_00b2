@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2118296153951478215",
+    "created_at": "2026-11-05T10:55:33.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T11:55:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118296153951478215"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1995146888249778177",
+          "start": 3,
+          "username": "Rin_Mashiro_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118296153951478215",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118186720357437548",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Rin_Mashiro_: 500followers了，抽个奖吧\n中奖者可选\n1. 新加坡isp（伪住宅ip），但线路差：150GB三个月使用权\n2.美西三网精品线路（伪家宽）：50GB三个月使用权\n*仅提供hy2/vless/anytls\n图二为us，图三为sg\n评论…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 658,
+        "media_key": "3_2118182899111583744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWVMH8baYAAawv4.png",
+        "width": 753
+      },
+      {
+        "height": 652,
+        "media_key": "3_2118186294488788992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWVPNlMa8AAyT5u.png",
+        "width": 605
+      },
+      {
+        "height": 647,
+        "media_key": "3_2118186309051351040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWVPObcaAAA1k0O.png",
+        "width": 616
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2118296153951478215",
+        "created_at": "2026-11-05T10:55:33.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T11:55:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118296153951478215"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1995146888249778177",
+              "start": 3,
+              "username": "Rin_Mashiro_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118296153951478215",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118186720357437548",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Rin_Mashiro_: 500followers了，抽个奖吧\n中奖者可选\n1. 新加坡isp（伪住宅ip），但线路差：150GB三个月使用权\n2.美西三网精品线路（伪家宽）：50GB三个月使用权\n*仅提供hy2/vless/anytls\n图二为us，图三为sg\n评论…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118182899111583744",
+            "3_2118186294488788992",
+            "3_2118186309051351040"
+          ]
+        },
+        "author_id": "1995146888249778177",
+        "conversation_id": "2118186720357437548",
+        "created_at": "2026-11-05T03:40:42.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T04:40:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118186720357437548"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/b65vjY86OB",
+              "end": 162,
+              "expanded_url": "https://x.com/Rin_Mashiro_/status/2118186720357437548/photo/1",
+              "media_key": "3_2118182899111583744",
+              "start": 139,
+              "url": "https://t.co/b65vjY86OB"
+            },
+            {
+              "display_url": "pic.x.com/b65vjY86OB",
+              "end": 162,
+              "expanded_url": "https://x.com/Rin_Mashiro_/status/2118186720357437548/photo/1",
+              "media_key": "3_2118186294488788992",
+              "start": 139,
+              "url": "https://t.co/b65vjY86OB"
+            },
+            {
+              "display_url": "pic.x.com/b65vjY86OB",
+              "end": 162,
+              "expanded_url": "https://x.com/Rin_Mashiro_/status/2118186720357437548/photo/1",
+              "media_key": "3_2118186309051351040",
+              "start": 139,
+              "url": "https://t.co/b65vjY86OB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118186720357437548",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118182899111583744"
+          },
+          {
+            "media_key": "3_2118186294488788992"
+          },
+          {
+            "media_key": "3_2118186309051351040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 2941,
+          "like_count": 63,
+          "quote_count": 1,
+          "reply_count": 51,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "500followers了，抽个奖吧\n中奖者可选\n1. 新加坡isp（伪住宅ip），但线路差：150GB三个月使用权\n2.美西三网精品线路（伪家宽）：50GB三个月使用权\n*仅提供hy2/vless/anytls\n图二为us，图三为sg\n评论参与，使用自有算法抽奖，三天后开奖 https://t.co/b65vjY86OB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2118296167478079850",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2111667222565544157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117153574304247808/zZaeqIJl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1109,
+          "following_count": 1812,
+          "like_count": 18943,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 930
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-30T15:04:29.000Z",
+        "description": "VPS梦女｜J-POP｜LLM｜ACGN｜JP EN CN｜SillyTavern二开及插件开发者\n赞助我买vps🤤(5HKU zfb&wx):https://t.co/wmNwajeo8B\nMail:rin@rin.best",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "buy.stripe.com/bJe9AU1r9ft",
+                "end": 95,
+                "expanded_url": "https://buy.stripe.com/bJe9AU1r9ft",
+                "start": 72,
+                "url": "https://t.co/wmNwajeo8B"
+              }
+            ]
+          }
+        },
+        "id": "1995146888249778177",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2118295869556756872",
+        "name": "Rin",
+        "pinned_tweet_id": "2114739340702323107",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1995146888249778177/1789446351",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2006297830823215106/c2krAf_a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 521,
+          "following_count": 186,
+          "like_count": 3911,
+          "listed_count": 1,
+          "media_count": 825,
+          "tweet_count": 7707
+        },
+        "url": "",
+        "username": "Rin_Mashiro_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

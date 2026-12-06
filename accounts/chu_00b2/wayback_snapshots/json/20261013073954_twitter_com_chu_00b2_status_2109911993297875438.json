@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2109894980945039722",
+    "created_at": "2026-10-13T07:39:54.000Z",
+    "display_text_range": [
+      14,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T08:39:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109911993297875438"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2107778150742786048",
+          "start": 0,
+          "username": "Jishenghu004"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109911993297875438",
+    "in_reply_to_user_id": "2107778150742786048",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109894980945039722",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Jishenghu004 蹲蹲喵，猫猫可爱喵"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2133,
+        "media_key": "3_2109894970144665600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUfaS_DbMAAwMa1.jpg",
+        "width": 1600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2109894980945039722",
+        "created_at": "2026-10-13T07:39:54.000Z",
+        "display_text_range": [
+          14,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T08:39:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109911993297875438"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2107778150742786048",
+              "start": 0,
+              "username": "Jishenghu004"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109911993297875438",
+        "in_reply_to_user_id": "2107778150742786048",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109894980945039722",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Jishenghu004 蹲蹲喵，猫猫可爱喵"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109894970144665600"
+          ]
+        },
+        "author_id": "2107778150742786048",
+        "conversation_id": "2109894980945039722",
+        "created_at": "2026-10-13T06:32:18.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T07:32:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109894980945039722"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/e3mjsrj8LY",
+              "end": 128,
+              "expanded_url": "https://x.com/Jishenghu004/status/2109894980945039722/photo/1",
+              "media_key": "3_2109894970144665600",
+              "start": 105,
+              "url": "https://t.co/e3mjsrj8LY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109894980945039722",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109894970144665600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 297,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 15,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "抽奖帖呀。\n一等：8杯🍋水(折32米)  1位\n二等：2杯🍋水(折8米)  3位\n三等：5.20米  3位\n评论关注即可参与，随机抽奖名额，会根据是否转发排放奖品。\n18号周日开奖🥰。\n(偷放一只学校的猫😽) https://t.co/e3mjsrj8LY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "description": "只是一个疑似双相的蕾蕾而已捏:3\n老公 @Orange_Chr1s",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 20,
+                "username": "Orange_Chr1s"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2109911993297875438",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2107726727762022615",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077689103819345920/1ZMEmXLK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 998,
+          "following_count": 1614,
+          "like_count": 17104,
+          "listed_count": 1,
+          "media_count": 65,
+          "tweet_count": 618
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-07T10:21:36.000Z",
+        "description": "内心丰盈者，独行也如众。\n白绝：@hujisheng05\n匿名提问欢迎：https://t.co/Hsu2P8luh9",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 28,
+                "start": 16,
+                "username": "hujisheng05"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/asuka080s1/bit",
+                "end": 59,
+                "expanded_url": "https://ngl.link/asuka080s1/bit",
+                "start": 36,
+                "url": "https://t.co/Hsu2P8luh9"
+              }
+            ]
+          }
+        },
+        "id": "2107778150742786048",
+        "is_identity_verified": false,
+        "location": "梅苑.",
+        "most_recent_tweet_id": "2109911451003654505",
+        "name": "槲寄生.(四代目)",
+        "pinned_tweet_id": "2109894980945039722",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2107778150742786048/1791385539",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107841613435453440/aI8honul_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 137,
+          "following_count": 111,
+          "like_count": 1958,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 386
+        },
+        "url": "",
+        "username": "Jishenghu004",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

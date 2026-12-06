@@ -1,0 +1,312 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111669211387084800"
+      ]
+    },
+    "author_id": "1932043060550242304",
+    "conversation_id": "2111669217808490625",
+    "created_at": "2026-10-18T04:02:29.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T05:02:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111669217808490625"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/w3WQOjqCpH",
+          "end": 31,
+          "expanded_url": "https://x.com/chu_00b2/status/2111669217808490625/photo/1",
+          "media_key": "3_2111669211387084800",
+          "start": 8,
+          "url": "https://t.co/w3WQOjqCpH"
+        },
+        {
+          "display_url": "x.com/lil_tea_cpp/st…",
+          "end": 55,
+          "expanded_url": "https://twitter.com/lil_tea_cpp/status/2111458731427074170",
+          "start": 32,
+          "url": "https://t.co/kPz9mNeWgy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111669217808490625",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111669211387084800"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111458731427074170",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我也来我也来！ https://t.co/w3WQOjqCpH https://t.co/kPz9mNeWgy"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1182,
+        "media_key": "3_2111669211387084800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU4n9avbQAAqBRa.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1182,
+        "media_key": "3_2111458699416137728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1ogAibcAAFs2W.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111669211387084800"
+          ]
+        },
+        "author_id": "1932043060550242304",
+        "conversation_id": "2111669217808490625",
+        "created_at": "2026-10-18T04:02:29.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T05:02:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111669217808490625"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/w3WQOjqCpH",
+              "end": 31,
+              "expanded_url": "https://x.com/chu_00b2/status/2111669217808490625/photo/1",
+              "media_key": "3_2111669211387084800",
+              "start": 8,
+              "url": "https://t.co/w3WQOjqCpH"
+            },
+            {
+              "display_url": "x.com/lil_tea_cpp/st…",
+              "end": 55,
+              "expanded_url": "https://twitter.com/lil_tea_cpp/status/2111458731427074170",
+              "start": 32,
+              "url": "https://t.co/kPz9mNeWgy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111669217808490625",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111669211387084800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111458731427074170",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我也来我也来！ https://t.co/w3WQOjqCpH https://t.co/kPz9mNeWgy"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111458699416137728"
+          ]
+        },
+        "author_id": "1990368873632436224",
+        "conversation_id": "2111458731427074170",
+        "created_at": "2026-10-17T14:06:05.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T15:06:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111458731427074170"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Kokb15ytw9",
+              "end": 30,
+              "expanded_url": "https://x.com/lil_tea_cpp/status/2111458731427074170/photo/1",
+              "media_key": "3_2111458699416137728",
+              "start": 7,
+              "url": "https://t.co/Kokb15ytw9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111458731427074170",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111458699416137728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 294,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我也要玩这个 https://t.co/Kokb15ytw9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2111669217808490625",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2111667222565544157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077689103819345920/1ZMEmXLK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1080,
+          "following_count": 1707,
+          "like_count": 17555,
+          "listed_count": 1,
+          "media_count": 71,
+          "tweet_count": 680
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-17T10:38:23.000Z",
+        "description": "she/her, infp\n无证不含糖上胶, od\n媳妇: @TSKrwglq\n妈妈: @Irosas_sub\n闺蜜: @error4221018\n双相 + adhd + bpd + cptsd\nsuper coder; trash rapper\nemail: lil.tea.cpp@gmail.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 39,
+                "start": 30,
+                "username": "TSKrwglq"
+              },
+              {
+                "end": 55,
+                "start": 44,
+                "username": "Irosas_sub"
+              },
+              {
+                "end": 73,
+                "start": 60,
+                "username": "error4221018"
+              }
+            ]
+          }
+        },
+        "id": "1990368873632436224",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2111667831238742094",
+        "name": "lil_tea 你茶姐🍥",
+        "pinned_tweet_id": "2110342769533423945",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1990368873632436224/1786183551",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098846514810699776/bKU9exnL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 421,
+          "following_count": 594,
+          "like_count": 24978,
+          "listed_count": 1,
+          "media_count": 101,
+          "tweet_count": 2518
+        },
+        "url": "",
+        "username": "lil_tea_cpp",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

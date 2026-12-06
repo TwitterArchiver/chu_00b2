@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1932043060550242304",
+    "conversation_id": "2110978401997881501",
+    "created_at": "2026-10-16T08:33:21.000Z",
+    "display_text_range": [
+      31,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T09:33:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111012611508887808"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1684493949044396032",
+          "start": 0,
+          "username": "Purity1415742"
+        },
+        {
+          "end": 30,
+          "id": "1629877998148042757",
+          "start": 15,
+          "username": "99905230523aol"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111012611508887808",
+    "in_reply_to_user_id": "1684493949044396032",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111011359496548477",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Purity1415742 @99905230523aol 6"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [99905230523aol].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "99905230523aol",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "99905230523aol"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932043060550242304",
+        "conversation_id": "2110978401997881501",
+        "created_at": "2026-10-16T08:33:21.000Z",
+        "display_text_range": [
+          31,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T09:33:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111012611508887808"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1684493949044396032",
+              "start": 0,
+              "username": "Purity1415742"
+            },
+            {
+              "end": 30,
+              "id": "1629877998148042757",
+              "start": 15,
+              "username": "99905230523aol"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111012611508887808",
+        "in_reply_to_user_id": "1684493949044396032",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111011359496548477",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Purity1415742 @99905230523aol 6"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1684493949044396032",
+        "conversation_id": "2110978401997881501",
+        "created_at": "2026-10-16T08:28:23.000Z",
+        "display_text_range": [
+          16,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T09:28:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111011359496548477"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1629877998148042757",
+              "start": 0,
+              "username": "99905230523aol"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111011359496548477",
+        "in_reply_to_user_id": "1684493949044396032",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110978401997881501",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@99905230523aol 他就是个傻逼，被晶个鬼啊，他被晶了我还不跑路，他就是号被封了还让我故意这样说，我要他改都不行"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T11:53:20.000Z",
+        "description": "只是一个疑似双相的蕾蕾而已捏:3",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CHU_00B2",
+                "end": 23,
+                "expanded_url": "https://t.me/CHU_00B2",
+                "start": 0,
+                "url": "https://t.co/rwHh2u1Pqk"
+              }
+            ]
+          }
+        },
+        "id": "1932043060550242304",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2111012611508887808",
+        "name": "Iris CHU_00B2🍥",
+        "pinned_tweet_id": "2110059270805057982",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932043060550242304/1789547183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077689103819345920/1ZMEmXLK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1072,
+          "following_count": 1658,
+          "like_count": 17426,
+          "listed_count": 1,
+          "media_count": 69,
+          "tweet_count": 657
+        },
+        "url": "https://t.co/rwHh2u1Pqk",
+        "username": "chu_00b2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-27T09:20:42.000Z",
+        "description": "",
+        "id": "1684493949044396032",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111011359496548477",
+        "name": "松散春夏季",
+        "pinned_tweet_id": "2110708952988299293",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108794420141391872/0IbfEjVT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 48,
+          "following_count": 88,
+          "like_count": 53,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 67
+        },
+        "url": "",
+        "username": "Purity1415742",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
